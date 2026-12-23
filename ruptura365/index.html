@@ -24,6 +24,12 @@
         --ink: #ece5d3;
         --ink-soft: #c9c0ab;
         --ink-mute: #948b74;
+        --paper: #f8f5ee;
+        --paper-card: #fffefb;
+        --line-light: #e0d7bf;
+        --ink-dark: #211b10;
+        --ink-dark-soft: #57503e;
+        --gold-ink: #7c5f14;
         --serif: "Spectral", Georgia, "Times New Roman", serif;
         --display: "Cinzel", "Spectral", Georgia, serif;
         --bottom-padding: 0px;
@@ -105,6 +111,44 @@
       p { margin: 0 0 20px; }
       .soft { color: var(--ink-soft); }
       .alt { background: var(--stone-900); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+      /* ---------- seções claras (branco intercalado) ---------- */
+      .light {
+        background:
+          radial-gradient(900px 420px at 90% -10%, rgba(201,162,74,.14), transparent 60%),
+          radial-gradient(700px 500px at -10% 110%, rgba(201,162,74,.08), transparent 55%),
+          linear-gradient(180deg, #fffefa 0%, var(--paper) 100%);
+        color: var(--ink-dark);
+        border-top: 1px solid var(--line-light);
+        border-bottom: 1px solid var(--line-light);
+      }
+      .light .sec-head { color: var(--ink-dark); }
+      .light .sec-head em { color: var(--gold-ink); }
+      .light .lead { color: var(--ink-dark); }
+      .light .soft { color: var(--ink-dark-soft); }
+      .light .rule { background: linear-gradient(90deg, var(--gold-deep), transparent); }
+      .light .rule-center { background: linear-gradient(90deg, transparent, var(--gold-deep), transparent); }
+      .light.dor p.big { color: var(--ink-dark); }
+      .light.dor .close-line { color: var(--ink-dark); }
+      .light.dor .close-line strong { color: var(--gold-ink); }
+      .light .items li { border-top-color: var(--line-light); }
+      .light .items li:last-child { border-bottom-color: var(--line-light); }
+      .light .items .num { -webkit-text-stroke: 1.5px var(--gold-deep); }
+      .light .items h3 { color: var(--ink-dark); }
+      .light .items p { color: var(--ink-dark-soft); }
+      .light .who .col { background: var(--paper-card); border-color: var(--line-light); box-shadow: 0 18px 40px rgba(33,27,16,.07); }
+      .light .who .col.no { border-top-color: #a89c7d; }
+      .light .who h3 { color: var(--ink-dark); }
+      .light .who li { color: var(--ink-dark-soft); }
+      .light .mark.ok { color: var(--gold-ink); }
+      .light .mark.no { color: #8d8271; }
+      .light .price-box { box-shadow: 0 30px 70px rgba(33,27,16,.28); }
+      .light .faq { border-top-color: var(--line-light); }
+      .light .faq-item { border-bottom-color: var(--line-light); }
+      .light .faq-q { color: var(--ink-dark); }
+      .light .faq-q .chev { border-color: var(--gold-deep); color: var(--gold-ink); }
+      .light .faq-item.open .chev { background: rgba(201,162,74,.18); }
+      .light .faq-a p { color: var(--ink-dark-soft); }
 
       /* dor */
       .dor p.big { font-size: clamp(1.25rem, 2.6vw, 1.5rem); line-height: 1.55; color: var(--ink); }
@@ -222,7 +266,7 @@
 
     <main>
       <!-- 2. DOR -->
-      <section class="dor">
+      <section class="dor light">
         <div class="narrow">
           <hr class="rule" />
           <h2 class="sec-head">Você já sabe o que precisa mudar.</h2>
@@ -245,7 +289,7 @@
       </section>
 
       <!-- 4. O QUE TEM DENTRO -->
-      <section>
+      <section class="light">
         <div class="wrap">
           <hr class="rule" />
           <h2 class="sec-head">O que tem dentro</h2>
@@ -352,7 +396,7 @@
       </section>
 
       <!-- 6. PARA QUEM É. E PARA QUEM NÃO É. -->
-      <section>
+      <section class="light">
         <div class="wrap">
           <hr class="rule" />
           <h2 class="sec-head">Para quem é. E para quem não é.</h2>
@@ -379,7 +423,7 @@
       </section>
 
       <!-- 7. PREÇO E REGRAS -->
-      <section class="alt">
+      <section class="light">
         <div class="wrap">
           <hr class="rule rule-center" />
           <h2 class="sec-head" style="text-align:center">Preço e regras</h2>
@@ -412,7 +456,7 @@
       </section>
 
       <!-- 9. PERGUNTAS FREQUENTES -->
-      <section class="alt">
+      <section class="light">
         <div class="narrow">
           <hr class="rule" />
           <h2 class="sec-head">Perguntas frequentes</h2>
