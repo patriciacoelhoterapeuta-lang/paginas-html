@@ -192,6 +192,43 @@
       }
       .devices .kiwi-badge .dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--kiwi-bright); box-shadow: 0 0 0 4px rgba(0,201,104,.22), 0 0 14px rgba(0,230,118,.8); }
 
+      /* a jornada */
+      .jornada {
+        background:
+          radial-gradient(760px 340px at 50% 0%, rgba(0,201,104,.08), transparent 60%),
+          radial-gradient(900px 420px at 50% 110%, rgba(201,162,74,.07), transparent 60%),
+          var(--stone-950);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        text-align: center;
+      }
+      .jornada p { color: var(--ink-soft); font-size: 1.16rem; max-width: 40rem; margin: 18px auto 0; }
+      .btn-kiwi {
+        background: linear-gradient(180deg, var(--kiwi-bright) 0%, var(--kiwi) 60%, #00a653 100%);
+        border-color: #5ff0a8;
+        color: #04150b;
+        box-shadow: 0 10px 30px rgba(0,201,104,.25), inset 0 1px 0 rgba(255,255,255,.4);
+        margin-top: 36px;
+      }
+      .btn-kiwi:hover { box-shadow: 0 16px 38px rgba(0,201,104,.32), inset 0 1px 0 rgba(255,255,255,.4); }
+      .btn-kiwi:focus-visible { outline-color: var(--kiwi-bright); }
+
+      /* modal do Dia 1 */
+      .modal { position: fixed; inset: 0; z-index: 60; display: none; align-items: center; justify-content: center; padding: 20px; background: rgba(5,4,3,.82); }
+      .modal.open { display: flex; }
+      .modal-box { display: flex; flex-direction: column; width: min(980px, 100%); height: min(90vh, 100%); background: var(--stone-900); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; box-shadow: 0 40px 90px rgba(0,0,0,.6); }
+      .modal-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--line); background: var(--stone-850); }
+      .modal-title { font-family: var(--display); font-size: .95rem; font-weight: 600; letter-spacing: .08em; color: var(--ink); }
+      .modal-close { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--gold-deep); background: none; color: var(--gold-bright); font-size: 1.15rem; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+      .modal-close:hover { background: rgba(201,162,74,.14); }
+      .modal-close:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
+      .modal-frame { flex: 1; width: 100%; border: 0; background: #fff; }
+      @media (max-width: 860px) {
+        .modal { padding: 8px; }
+        .modal-box { width: 100%; height: calc(100dvh - 16px); }
+        .jornada .btn-kiwi { width: 100%; }
+      }
+
       /* triângulo da tríade */
       .triad-figure { max-width: 600px; margin: 54px auto 0; }
       .triad-figure svg { display: block; width: 100%; height: auto; }
@@ -321,7 +358,17 @@
         </figure>
       </section>
 
-      <!-- 4. O QUE TEM DENTRO -->
+      <!-- 4. A JORNADA -->
+      <section class="jornada">
+        <div class="narrow">
+          <hr class="rule rule-center" />
+          <h2 class="sec-head">A Jornada: 84 dias, uma missão por dia</h2>
+          <p>É o caminho que leva você do ponto onde está hoje até construir uma Vida Disruptiva. São 84 dias, 12 semanas, uma missão por dia: você abre a área, faz a missão do dia com a ferramenta APAR, registra a sua nota emocional e segue. Sem maratona e sem conteúdo jogado: um dia liberado por vez, na ordem certa.</p>
+          <button class="btn btn-kiwi" id="openDay1" type="button">VEJA UM DIA DA JORNADA POR DENTRO</button>
+        </div>
+      </section>
+
+      <!-- 5. O QUE TEM DENTRO -->
       <section class="light">
         <div class="wrap">
           <hr class="rule" />
@@ -361,7 +408,7 @@
         </div>
       </section>
 
-      <!-- 5. A TRÍADE -->
+      <!-- 6. A TRÍADE -->
       <section class="alt">
         <div class="wrap">
           <hr class="rule" />
@@ -428,7 +475,7 @@
         </div>
       </section>
 
-      <!-- 6. PARA QUEM É. E PARA QUEM NÃO É. -->
+      <!-- 7. PARA QUEM É. E PARA QUEM NÃO É. -->
       <section class="light">
         <div class="wrap">
           <hr class="rule" />
@@ -455,7 +502,7 @@
         </div>
       </section>
 
-      <!-- 7. PREÇO E REGRAS -->
+      <!-- 8. PREÇO E REGRAS -->
       <section class="light">
         <div class="wrap">
           <hr class="rule rule-center" />
@@ -470,7 +517,7 @@
         </div>
       </section>
 
-      <!-- 8. QUEM CONDUZ -->
+      <!-- 9. QUEM CONDUZ -->
       <section>
         <div class="wrap">
           <div class="guides">
@@ -488,7 +535,7 @@
         </div>
       </section>
 
-      <!-- 9. PERGUNTAS FREQUENTES -->
+      <!-- 10. PERGUNTAS FREQUENTES -->
       <section class="light">
         <div class="narrow">
           <hr class="rule" />
@@ -518,7 +565,7 @@
         </div>
       </section>
 
-      <!-- 10. CTA FINAL -->
+      <!-- 11. CTA FINAL -->
       <section class="final stone-bg grain">
         <div class="narrow">
           <hr class="rule rule-center" />
@@ -536,6 +583,17 @@
         <p>Terapia Breve com Hipnose, Maringá e online. Programa educacional: não substitui terapia nem acompanhamento profissional quando necessário.</p>
       </div>
     </footer>
+
+    <!-- MODAL: DIA 1 DA JORNADA -->
+    <div class="modal" id="dayModal" aria-hidden="true">
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="dayModalTitle">
+        <div class="modal-head">
+          <span class="modal-title" id="dayModalTitle">Dia 1 da Jornada em Autoria: Carta ao Futuro</span>
+          <button class="modal-close" id="closeDay1" type="button" aria-label="Fechar">✕</button>
+        </div>
+        <iframe class="modal-frame" id="dayFrame" title="Dia 1 da Jornada em Autoria: Carta ao Futuro" data-src="https://patriciacoelhoterapeuta-lang.github.io/paginas-html/dia-01-carta-ao-futuro.html"></iframe>
+      </div>
+    </div>
 
     <script>
       (function () {
@@ -563,6 +621,34 @@
           first.style.maxHeight = first.scrollHeight + "px";
           items[0].querySelector(".faq-q").setAttribute("aria-expanded", "true");
         }
+
+        var modal = document.getElementById("dayModal");
+        var frame = document.getElementById("dayFrame");
+        var openBtn = document.getElementById("openDay1");
+        var closeBtn = document.getElementById("closeDay1");
+        function openModal() {
+          if (!frame.getAttribute("src")) {
+            frame.setAttribute("src", frame.getAttribute("data-src"));
+          }
+          modal.classList.add("open");
+          modal.setAttribute("aria-hidden", "false");
+          document.body.style.overflow = "hidden";
+          closeBtn.focus();
+        }
+        function closeModal() {
+          modal.classList.remove("open");
+          modal.setAttribute("aria-hidden", "true");
+          document.body.style.overflow = "";
+          openBtn.focus();
+        }
+        openBtn.addEventListener("click", openModal);
+        closeBtn.addEventListener("click", closeModal);
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) closeModal();
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+        });
       })();
     </script>
   </body>
