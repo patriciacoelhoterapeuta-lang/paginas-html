@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <meta name="description" content="O amor não basta. Novo livro de Patrícia Coelho e Claudinei Silva. Versão digital: R$ 49,90." />
     <link rel="icon" href="data:," />
     <title>O Amor Não Basta · Patrícia Coelho e Claudinei Silva</title>
@@ -12,8 +12,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
     <style>
       :root {
-        --bg: #fdfcf9;
-        --bg-soft: #f6f2e9;
+        color-scheme: light;
+        --bg: #faf7f2;
+        --bg-soft: #f3eee3;
         --card: #fffefa;
         --ink: #221e16;
         --ink-soft: #57503f;
@@ -22,9 +23,9 @@
         --gold-strong: #8a6521;
         --gold-soft: #cdb27a;
         --line: #eae3d0;
-        --band: #1c1811;
-        --band-ink: #f5f1e6;
-        --band-muted: #c6bda6;
+        --band: #f3eee3;
+        --band-ink: #221e16;
+        --band-muted: #57503f;
         --shadow-book: 2px 6px 14px rgba(74, 60, 28, 0.1), 14px 28px 44px -12px rgba(74, 60, 28, 0.22), 34px 60px 90px -30px rgba(74, 60, 28, 0.28);
         --shadow-photo: 0 24px 48px -20px rgba(74, 60, 28, 0.22), 0 8px 20px -10px rgba(74, 60, 28, 0.12);
         --halo: rgba(201, 169, 97, 0.16);
@@ -32,28 +33,6 @@
         --serif-display: "Playfair Display", "Georgia", serif;
         --serif-body: "Source Serif 4", "Georgia", serif;
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #15120d;
-          --bg-soft: #1b1712;
-          --card: #1e1a13;
-          --ink: #f2ecdd;
-          --ink-soft: #d6cdb6;
-          --muted: #a2987f;
-          --gold: #c9a24b;
-          --gold-strong: #dcb566;
-          --gold-soft: #a8853f;
-          --line: #2f2a1e;
-          --band: #0e0b07;
-          --band-ink: #f5f1e6;
-          --band-muted: #b3a88f;
-          --shadow-book: 2px 6px 14px rgba(0, 0, 0, 0.45), 14px 28px 44px -12px rgba(0, 0, 0, 0.55), 34px 60px 90px -30px rgba(0, 0, 0, 0.65);
-          --shadow-photo: 0 24px 48px -20px rgba(0, 0, 0, 0.6), 0 8px 20px -10px rgba(0, 0, 0, 0.5);
-          --halo: rgba(201, 162, 75, 0.12);
-          --ground: rgba(0, 0, 0, 0.55);
-        }
-      }
-
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
       body {
@@ -433,7 +412,7 @@
       .faq .answer p { margin: 0; }
 
       /* ---------- CTA final ---------- */
-      .final { background: var(--band); color: var(--band-ink); text-align: center; }
+      .final { background: var(--band); color: var(--band-ink); text-align: center; border-top: 1px solid var(--line); }
       .final .tri { margin-bottom: 30px; }
       .final h2 {
         letter-spacing: 0;
