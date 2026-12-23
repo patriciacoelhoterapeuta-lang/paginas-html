@@ -212,8 +212,10 @@
       }
       .btn-kiwi:hover { box-shadow: 0 16px 38px rgba(0,201,104,.32), inset 0 1px 0 rgba(255,255,255,.4); }
       .btn-kiwi:focus-visible { outline-color: var(--kiwi-bright); }
+      .jornada-btns { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 36px; }
+      .jornada-btns .btn-kiwi { margin-top: 0; }
 
-      /* modal do Dia 1 */
+      /* modal das ferramentas da Jornada */
       .modal { position: fixed; inset: 0; z-index: 60; display: none; align-items: center; justify-content: center; padding: 20px; background: rgba(5,4,3,.82); }
       .modal.open { display: flex; }
       .modal-box { display: flex; flex-direction: column; width: min(980px, 100%); height: min(90vh, 100%); background: var(--stone-900); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; box-shadow: 0 40px 90px rgba(0,0,0,.6); }
@@ -226,7 +228,8 @@
       @media (max-width: 860px) {
         .modal { padding: 8px; }
         .modal-box { width: 100%; height: calc(100dvh - 16px); }
-        .jornada .btn-kiwi { width: 100%; }
+        .jornada-btns { flex-direction: column; }
+        .jornada-btns .btn-kiwi { width: 100%; }
       }
 
       /* triângulo da tríade */
@@ -400,7 +403,10 @@
           <hr class="rule rule-center" />
           <h2 class="sec-head">A Jornada: 84 dias, uma missão por dia</h2>
           <p>É o caminho que leva você do ponto onde está hoje até construir uma Vida Disruptiva. São 84 dias, 12 semanas, uma missão por dia: você abre a área, faz a missão do dia com a ferramenta APAR, registra a sua nota emocional e segue. Sem maratona e sem conteúdo jogado: um dia liberado por vez, na ordem certa.</p>
-          <button class="btn btn-kiwi" id="openDay1" type="button">VEJA UM DIA DA JORNADA POR DENTRO</button>
+          <div class="jornada-btns">
+            <button class="btn btn-kiwi tool-open" type="button" data-title="Semana 3 da Jornada em Autoria: Ressignificação" data-src="https://patriciacoelhoterapeuta-lang.github.io/paginas-html/Semana3-dia03-ressignificacao.HTML">VEJA A FERRAMENTA: RESSIGNIFICAÇÃO</button>
+            <button class="btn btn-kiwi tool-open" type="button" data-title="Semana 2 da Jornada em Autoria: Matriz da Mudança" data-src="https://patriciacoelhoterapeuta-lang.github.io/paginas-html/semana2-dia01-matriz-mudanca.html">VEJA A FERRAMENTA: MATRIZ DA MUDANÇA</button>
+          </div>
         </div>
       </section>
 
@@ -671,14 +677,14 @@
       </div>
     </footer>
 
-    <!-- MODAL: DIA 1 DA JORNADA -->
-    <div class="modal" id="dayModal" aria-hidden="true">
-      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="dayModalTitle">
+    <!-- MODAL: FERRAMENTAS DA JORNADA -->
+    <div class="modal" id="toolModal" aria-hidden="true">
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="toolModalTitle">
         <div class="modal-head">
-          <span class="modal-title" id="dayModalTitle">Dia 1 da Jornada em Autoria: Carta ao Futuro</span>
-          <button class="modal-close" id="closeDay1" type="button" aria-label="Fechar">✕</button>
+          <span class="modal-title" id="toolModalTitle">Ferramenta da Jornada em Autoria</span>
+          <button class="modal-close" id="closeTool" type="button" aria-label="Fechar">✕</button>
         </div>
-        <iframe class="modal-frame" id="dayFrame" title="Dia 1 da Jornada em Autoria: Carta ao Futuro" data-src="https://patriciacoelhoterapeuta-lang.github.io/paginas-html/dia-01-carta-ao-futuro.html"></iframe>
+        <iframe class="modal-frame" id="toolFrame" title="Ferramenta da Jornada em Autoria"></iframe>
       </div>
     </div>
 
@@ -709,13 +715,20 @@
           items[0].querySelector(".faq-q").setAttribute("aria-expanded", "true");
         }
 
-        var modal = document.getElementById("dayModal");
-        var frame = document.getElementById("dayFrame");
-        var openBtn = document.getElementById("openDay1");
-        var closeBtn = document.getElementById("closeDay1");
-        function openModal() {
-          if (!frame.getAttribute("src")) {
-            frame.setAttribute("src", frame.getAttribute("data-src"));
+        var modal = document.getElementById("toolModal");
+        var frame = document.getElementById("toolFrame");
+        var titleEl = document.getElementById("toolModalTitle");
+        var openBtns = document.querySelectorAll(".tool-open");
+        var closeBtn = document.getElementById("closeTool");
+        var lastTrigger = null;
+        function openModal(btn) {
+          lastTrigger = btn;
+          var title = btn.getAttribute("data-title");
+          var src = btn.getAttribute("data-src");
+          titleEl.textContent = title;
+          frame.setAttribute("title", title);
+          if (frame.getAttribute("src") !== src) {
+            frame.setAttribute("src", src);
           }
           modal.classList.add("open");
           modal.setAttribute("aria-hidden", "false");
@@ -726,9 +739,11 @@
           modal.classList.remove("open");
           modal.setAttribute("aria-hidden", "true");
           document.body.style.overflow = "";
-          openBtn.focus();
+          if (lastTrigger) lastTrigger.focus();
         }
-        openBtn.addEventListener("click", openModal);
+        openBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () { openModal(btn); });
+        });
         closeBtn.addEventListener("click", closeModal);
         modal.addEventListener("click", function (e) {
           if (e.target === modal) closeModal();
