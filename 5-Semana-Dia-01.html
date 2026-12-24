@@ -126,8 +126,8 @@ textarea::placeholder{font-family:'Crimson Pro',serif;font-style:italic;color:rg
       <textarea id="resp_motivos" placeholder="1. Exemplo de motivo...&#10;2. Outro motivo...&#10;...&#10;100. Meu centésimo motivo."></textarea>
       
       <div class="form-actions">
-        <button class="btn-clear" onclick="document.getElementById('resp_motivos').value=''">LIMPAR</button>
-        <button class="btn-save" onclick="alert('Sua lista foi salva com sucesso!')">SALVAR</button>
+        <button class="btn-clear" onclick="jornadaLimpar()">LIMPAR</button>
+        <button class="btn-save" onclick="jornadaSalvar('Sua lista foi salva com sucesso!')">SALVAR</button>
       </div>
     </div>
   </div>
@@ -161,6 +161,28 @@ textarea::placeholder{font-family:'Crimson Pro',serif;font-style:italic;color:rg
 
     document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
   });
+</script>
+<script>
+(function () {
+  var CHAVE = 'jornada_autoria_semana5_dia1';
+  function campos() { return Array.prototype.slice.call(document.querySelectorAll('textarea')); }
+  window.jornadaSalvar = function (mensagem) {
+    try {
+      localStorage.setItem(CHAVE, JSON.stringify(campos().map(function (c) { return c.value; })));
+      alert(mensagem);
+    } catch (e) {
+      alert('Não foi possível salvar neste navegador. Copie o seu texto antes de sair.');
+    }
+  };
+  window.jornadaLimpar = function () {
+    campos().forEach(function (c) { c.value = ''; });
+    try { localStorage.removeItem(CHAVE); } catch (e) {}
+  };
+  try {
+    var salvo = JSON.parse(localStorage.getItem(CHAVE) || '[]');
+    campos().forEach(function (c, i) { if (salvo[i]) c.value = salvo[i]; });
+  } catch (e) {}
+})();
 </script>
 </body>
 </html>

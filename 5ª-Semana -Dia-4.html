@@ -138,8 +138,8 @@ textarea::placeholder{font-family:'Crimson Pro',serif;font-style:italic;color:rg
       </div>
       
       <div class="form-actions">
-        <button class="btn-clear" onclick="const tx=document.querySelectorAll('textarea'); tx.forEach(t=>t.value='')">LIMPAR</button>
-        <button class="btn-save" onclick="alert('Suas reflexões foram salvas com sucesso!')">SALVAR</button>
+        <button class="btn-clear" onclick="jornadaLimpar()">LIMPAR</button>
+        <button class="btn-save" onclick="jornadaSalvar('Suas reflexões foram salvas com sucesso!')">SALVAR</button>
       </div>
     </div>
   </div>
@@ -158,5 +158,27 @@ textarea::placeholder{font-family:'Crimson Pro',serif;font-style:italic;color:rg
     <p>© Jornada em Autoria · Claudinei Silva & Patricia Coelho · Todos os direitos reservados</p>
   </footer>
 </div>
+<script>
+(function () {
+  var CHAVE = 'jornada_autoria_semana5_dia4';
+  function campos() { return Array.prototype.slice.call(document.querySelectorAll('textarea')); }
+  window.jornadaSalvar = function (mensagem) {
+    try {
+      localStorage.setItem(CHAVE, JSON.stringify(campos().map(function (c) { return c.value; })));
+      alert(mensagem);
+    } catch (e) {
+      alert('Não foi possível salvar neste navegador. Copie o seu texto antes de sair.');
+    }
+  };
+  window.jornadaLimpar = function () {
+    campos().forEach(function (c) { c.value = ''; });
+    try { localStorage.removeItem(CHAVE); } catch (e) {}
+  };
+  try {
+    var salvo = JSON.parse(localStorage.getItem(CHAVE) || '[]');
+    campos().forEach(function (c, i) { if (salvo[i]) c.value = salvo[i]; });
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
