@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Caderno de Exercícios para Viver Livre e Parar de se Culpar. PDF ilustrado de 40 páginas em A4 para imprimir e escrever à mão. Por Nei Silva e Patrícia Coelho. R$ 19,00.">
+<link rel="icon" href="data:,">
+<title>Caderno para Viver Livre e Parar de se Culpar · R$ 19,00</title>
+<!-- META PIXEL: passo futuro do lançamento. Quando o pixel for criado na Meta, colar o código oficial aqui, logo antes do fechamento desta tag head. Nenhum ID foi inventado nesta versão. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" imagesrcset="img01.jpg 800w, img02.jpg 1240w" imagesizes="(max-width: 600px) 92vw, 520px" fetchpriority="high">
+<style>
+:root{
+  --paper:#fffef6;
+  --paper2:#fff9e8;
+  --ink:#1c2440;
+  --navy:#1b2a6b;
+  --navy2:#24378c;
+  --pink:#e94e7a;
+  --pink-soft:#ffe3ec;
+  --teal:#0ea88f;
+  --teal-soft:#dcf7f0;
+  --orange:#ff7a1f;
+  --orange-soft:#ffe9d6;
+  --yellow:#ffc93c;
+  --purple:#6c4bd8;
+  --grid:rgba(59,110,180,.14);
+  --grid-strong:rgba(59,110,180,.20);
+  --line:#e8e2cf;
+  --muted:#5a6076;
+  --radius:22px;
+  --shadow:0 18px 40px rgba(27,42,107,.14);
+  --bottom-padding:0px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Nunito",system-ui,sans-serif;
+  font-size:16px;
+  color:var(--ink);
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size:26px 26px;
+  background-position:center top;
+  padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+h1,h2,h3{overflow-wrap:break-word}
+a{color:inherit}
+button,[role="button"],summary{ min-height:44px; }
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.hand{font-family:"Caveat",cursive}
+.display{font-family:"Baloo 2",system-ui,sans-serif;line-height:.95;letter-spacing:-.01em}
+
+/* top strip */
+.topstrip{
+  background:var(--navy);color:#fff;text-align:center;
+  padding:10px 16px;font-weight:800;font-size:.92rem;letter-spacing:.01em;
+}
+.topstrip strong{color:var(--yellow)}
+.topstrip .dot{color:var(--pink);padding:0 4px}
+
+/* hero */
+.hero{padding:28px 0 54px;position:relative}
+.hero-grid{display:grid;gap:36px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:48px}.hero{padding:44px 0 70px}}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:2px solid var(--ink);border-radius:999px;
+  padding:8px 14px;font-weight:900;font-size:.86rem;
+  box-shadow:4px 4px 0 var(--ink);transform:rotate(-1deg);
+}
+.badge i{width:10px;height:10px;border-radius:50%;background:var(--pink);display:inline-block;flex:none}
+.hero h1{
+  font-size:clamp(2.5rem,8vw,4.4rem);margin:20px 0 6px;color:var(--navy);
+}
+.hero h1 .hl-pink{color:var(--pink);position:relative;white-space:nowrap}
+.hero h1 .hl-pink::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:10px;
+  background:var(--yellow);opacity:.65;z-index:-1;border-radius:99px;
+}
+.hero .hand-sub{font-size:clamp(1.7rem,5vw,2.3rem);color:var(--teal);margin:4px 0 14px;font-weight:700}
+.hero p.lead{font-size:1.13rem;line-height:1.6;color:#2e3552;margin:0 0 20px;max-width:34rem}
+.hero p.lead strong{color:var(--navy)}
+.price-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:22px 0 14px}
+.price-box{
+  background:#fff;border:2.5px dashed var(--pink);border-radius:18px;
+  padding:12px 18px;transform:rotate(-1.2deg);text-align:center;
+}
+.price-box small{display:block;font-weight:900;letter-spacing:.08em;font-size:.72rem;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
+.price-box b{font-family:"Baloo 2";font-size:2.4rem;color:var(--navy);line-height:1;display:flex;align-items:baseline;justify-content:center;gap:7px}
+.price-box b .cur{font-size:1.15rem}
+.cta{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--pink);color:#fff;text-decoration:none;
+  font-family:"Baloo 2";font-weight:800;font-size:1.08rem;letter-spacing:.01em;
+  padding:18px 26px;border-radius:999px;border:2.5px solid var(--ink);
+  box-shadow:6px 6px 0 var(--ink);transition:transform .15s ease, box-shadow .15s ease;
+  text-align:center;min-height:56px;width:100%;
+}
+@media(min-width:560px){.cta{width:auto}}
+.cta:hover{transform:translate(-1px,-1px);box-shadow:8px 8px 0 var(--ink)}
+.cta:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.cta.teal{background:var(--teal)}
+.cta.navy{background:var(--navy)}
+.seal{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-weight:800;font-size:.92rem;color:var(--navy)}
+.seal span::before{content:"✓ ";color:var(--teal);font-weight:900}
+.micro{font-size:.94rem;color:var(--muted);font-weight:600;margin-top:10px;line-height:1.5}
+
+.cover-col{position:relative;max-width:520px;margin-inline:auto;width:100%}
+.cover-frame{
+  background:#fff;padding:12px;border-radius:18px;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(1.6deg);position:relative;
+}
+.cover-frame img{border-radius:10px;aspect-ratio:1240/1754;object-fit:cover;width:100%}
+.tape{
+  position:absolute;width:120px;height:34px;background:rgba(255,201,60,.75);
+  top:-14px;left:50%;transform:translateX(-50%) rotate(-3deg);
+  border-left:2px dashed rgba(0,0,0,.12);border-right:2px dashed rgba(0,0,0,.12);
+  z-index:2;
+}
+.sticker{
+  position:absolute;font-family:"Baloo 2";font-weight:800;color:#fff;
+  border:2.5px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.18);
+  border-radius:999px;padding:10px 16px;font-size:.92rem;text-align:center;line-height:1.15;
+}
+.sticker.s1{background:var(--teal);right:-8px;top:22px;transform:rotate(5deg)}
+.sticker.s2{background:var(--orange);left:-8px;bottom:34px;transform:rotate(-5deg)}
+@media(max-width:420px){.sticker{font-size:.8rem;padding:8px 12px}.sticker.s1{right:2px}.sticker.s2{left:2px}}
+.cover-caption{text-align:center;margin-top:18px}
+.cover-caption .hand{font-size:1.6rem;color:var(--navy)}
+
+/* sections */
+section{padding:56px 0}
+.kicker{
+  display:inline-block;font-family:"Caveat",cursive;font-size:1.7rem;font-weight:700;
+  padding:2px 14px;border-radius:999px;margin-bottom:10px;transform:rotate(-1deg);
+}
+.kicker.pink{background:var(--pink-soft);color:#b4234f}
+.kicker.teal{background:var(--teal-soft);color:#08705e}
+.kicker.orange{background:var(--orange-soft);color:#9a4a00}
+.kicker.navy{background:#e2e7ff;color:var(--navy)}
+h2.title{font-family:"Baloo 2";font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.05;color:var(--navy);margin:0 0 14px}
+.section-intro{font-size:1.08rem;line-height:1.65;color:#333a59;max-width:44rem;margin:0 0 28px}
+
+/* dor */
+.dor-grid{display:grid;gap:18px}
+@media(min-width:760px){.dor-grid{grid-template-columns:1fr 1fr}}
+.dor-card{
+  background:#fff;border:2px solid var(--ink);border-radius:var(--radius);
+  padding:24px;box-shadow:6px 6px 0 rgba(27,42,107,.14);position:relative;
+}
+.dor-card:nth-child(odd){transform:rotate(-.4deg)}
+.dor-card:nth-child(even){transform:rotate(.4deg)}
+.dor-num{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  font-family:"Baloo 2";font-weight:800;color:#fff;font-size:1.2rem;margin-bottom:14px;
+}
+.dor-card h3{font-family:"Baloo 2";font-size:1.3rem;color:var(--navy);margin:0 0 8px;line-height:1.15}
+.dor-card p{margin:0;line-height:1.6;color:#3a405e}
+.dor-close{
+  margin-top:26px;background:var(--navy);color:#fff;border-radius:var(--radius);
+  padding:26px;text-align:center;
+}
+.dor-close .hand{font-size:2rem;color:var(--yellow)}
+.dor-close p{margin:6px auto 0;max-width:38rem;line-height:1.6;font-size:1.05rem}
+
+/* o que e */
+.what-box{
+  background:#fff;border:2px solid var(--line);border-radius:28px;padding:28px;
+  box-shadow:var(--shadow);
+}
+@media(min-width:760px){.what-box{padding:38px}}
+.what-box .alert{
+  background:var(--paper2);border:2px dashed var(--orange);border-radius:16px;
+  padding:16px 18px;font-weight:700;line-height:1.55;margin-bottom:26px;
+}
+.what-box .alert strong{color:#9a4a00}
+.topics{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+@media(min-width:760px){.topics{grid-template-columns:1fr 1fr}}
+.topics li{
+  display:flex;gap:12px;align-items:flex-start;background:var(--paper);
+  border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;
+  font-weight:700;line-height:1.45;
+}
+.topics li::before{
+  content:"✓";flex:none;width:28px;height:28px;border-radius:50%;
+  background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:900;font-size:.95rem;margin-top:1px;
+}
+.topics li:nth-child(3n+2)::before{background:var(--pink)}
+.topics li:nth-child(3n)::before{background:var(--orange)}
+
+/* steps */
+.steps{display:grid;gap:18px}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{
+  background:#fff;border-radius:var(--radius);padding:26px;border:2px solid var(--ink);
+  box-shadow:6px 6px 0 var(--ink);text-align:left;
+}
+.step .n{font-family:"Caveat",cursive;font-size:3.2rem;line-height:1;font-weight:700}
+.step h3{font-family:"Baloo 2";color:var(--navy);font-size:1.35rem;margin:8px 0 8px}
+.step p{margin:0;line-height:1.6;color:#3a405e}
+
+/* gallery */
+.gallery{display:grid;gap:20px}
+@media(min-width:700px){.gallery{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.gallery{grid-template-columns:repeat(4,1fr)}}
+.page-card{
+  background:#fff;border-radius:18px;padding:10px;border:1px solid var(--line);
+  box-shadow:0 12px 28px rgba(27,42,107,.12);text-align:left;cursor:pointer;width:100%;
+  font:inherit;color:inherit;
+}
+.page-card img{border-radius:10px;aspect-ratio:1240/1754;object-fit:cover;width:100%}
+.page-card figcaption{padding:12px 6px 6px}
+.page-card figcaption b{font-family:"Baloo 2";color:var(--navy);display:block;font-size:1.05rem}
+.page-card figcaption span{font-size:.95rem;color:var(--muted);font-weight:600;line-height:1.45;display:block;margin-top:2px}
+.page-card .zoom{font-size:.82rem;font-weight:900;color:var(--teal);letter-spacing:.04em;text-transform:uppercase}
+
+/* para quem */
+.fit-grid{display:grid;gap:20px}
+@media(min-width:820px){.fit-grid{grid-template-columns:1fr 1fr}}
+.fit{
+  border-radius:24px;padding:28px;border:2px solid var(--ink);
+}
+.fit.yes{background:#eefcf7;box-shadow:6px 6px 0 var(--teal)}
+.fit.no{background:#fff5f6;box-shadow:6px 6px 0 var(--pink)}
+.fit h3{font-family:"Baloo 2";font-size:1.5rem;margin:0 0 16px}
+.fit.yes h3{color:#08705e}.fit.no h3{color:#b4234f}
+.fit ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fit li{display:flex;gap:10px;line-height:1.55;font-weight:600}
+.fit.yes li::before{content:"✓";color:var(--teal);font-weight:900;flex:none}
+.fit.no li::before{content:"✕";color:var(--pink);font-weight:900;flex:none}
+.fit-note{margin-top:20px;text-align:center;font-weight:700;color:var(--navy);line-height:1.6}
+.fit-note .hand{font-size:1.8rem;display:block;color:var(--pink)}
+
+/* authors */
+.authors{background:var(--navy);border-radius:32px;padding:28px;color:#fff;overflow:hidden}
+@media(min-width:820px){.authors{padding:44px}}
+.authors-grid{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.authors-grid{grid-template-columns:.92fr 1.08fr}}
+.authors figure{margin:0;background:#fff;padding:10px;border-radius:18px;transform:rotate(-1.2deg);box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.authors figure img{border-radius:10px;aspect-ratio:1240/1754;object-fit:cover;width:100%}
+.authors h2{color:#fff}
+.authors h2 .y{color:var(--yellow)}
+.authors p{line-height:1.65;color:#dbe2ff;font-size:1.05rem}
+.authors p strong{color:#fff}
+.creds{display:grid;gap:10px;margin:20px 0}
+.creds span{
+  background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:12px 14px;font-weight:800;line-height:1.4;
+}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.socials a{
+  background:#fff;color:var(--navy);text-decoration:none;font-weight:900;
+  padding:12px 16px;border-radius:999px;font-size:.94rem;display:inline-flex;align-items:center;min-height:44px;
+}
+.socials a:hover{background:var(--yellow)}
+
+/* offer */
+.offer{
+  background:#fff;border:3px solid var(--ink);border-radius:28px;
+  box-shadow:10px 10px 0 var(--pink);padding:30px;text-align:center;max-width:760px;margin-inline:auto;
+}
+@media(min-width:760px){.offer{padding:44px}}
+.offer .hand{font-size:2.1rem;color:var(--pink)}
+.offer h2{margin-top:2px}
+.offer-price{font-family:"Baloo 2";color:var(--navy);line-height:1;margin:18px 0 4px}
+.offer-price small{display:block;font-family:"Nunito";font-weight:900;letter-spacing:.08em;font-size:.78rem;color:var(--muted);text-transform:uppercase;margin-bottom:10px}
+.offer-price b{font-size:clamp(3.4rem,10vw,5rem);display:flex;align-items:baseline;justify-content:center;gap:10px}
+.offer-price b .cur{font-size:1.9rem}
+.offer ul{list-style:none;margin:22px auto;padding:0;text-align:left;max-width:30rem;display:grid;gap:12px}
+.offer li{display:flex;gap:10px;font-weight:700;line-height:1.5}
+.offer li::before{content:"✓";color:var(--teal);font-weight:900;flex:none}
+.guarantee{font-size:.94rem;color:var(--muted);font-weight:600;line-height:1.6;max-width:32rem;margin:16px auto 0}
+
+/* faq */
+.faq-list{display:grid;gap:14px;max-width:820px}
+details{
+  background:#fff;border:2px solid var(--ink);border-radius:18px;overflow:hidden;
+}
+details summary{
+  cursor:pointer;list-style:none;padding:18px 20px;font-family:"Baloo 2";
+  font-weight:700;color:var(--navy);font-size:1.12rem;display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:1.6rem;color:var(--pink);flex:none;line-height:1}
+details[open ] summary::after{content:"−"}
+details .ans{padding:0 20px 20px;line-height:1.65;color:#3a405e}
+details .ans p{margin:0}
+
+/* final cta + footer */
+.final{text-align:center}
+.final .hand{font-size:clamp(2rem,6vw,2.8rem);color:var(--navy)}
+footer{
+  background:var(--navy);color:#cdd6ff;padding:44px 0 110px;margin-top:20px;
+}
+@media(min-width:760px){footer{padding-bottom:44px}}
+footer .quote{
+  font-family:"Caveat",cursive;font-size:clamp(1.8rem,5vw,2.5rem);color:#fff;
+  text-align:center;line-height:1.25;max-width:46rem;margin:0 auto 26px;
+}
+footer .cols{display:grid;gap:24px;text-align:center}
+@media(min-width:760px){footer .cols{grid-template-columns:1fr 1fr 1fr;text-align:left}}
+footer h4{font-family:"Baloo 2";color:#fff;margin:0 0 10px;font-size:1.05rem}
+footer a{color:#cdd6ff;text-decoration:none;font-weight:700;display:inline-block;padding:6px 0;min-height:32px}
+footer a:hover{color:var(--yellow);text-decoration:underline}
+footer p{line-height:1.6;margin:0;font-size:.95rem}
+.copyright{border-top:1px solid rgba(255,255,255,.18);margin-top:30px;padding-top:20px;text-align:center;font-size:.88rem;line-height:1.6}
+
+/* sticky mobile cta */
+.sticky-cta{
+  position:fixed;left:12px;right:12px;bottom:calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+  z-index:50;display:none;
+}
+.sticky-cta a{
+  display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+  background:var(--pink);color:#fff;text-decoration:none;font-family:"Baloo 2";font-weight:800;
+  padding:16px 18px;border-radius:999px;border:2.5px solid var(--ink);box-shadow:0 12px 28px rgba(0,0,0,.25);
+  font-size:1rem;min-height:56px;text-align:center;
+}
+.sticky-cta.show{display:block}
+.sticky-cta.hide{display:none !important}
+@media(min-width:900px){.sticky-cta{display:none !important}}
+
+/* lightbox */
+dialog#lightbox{
+  border:none;padding:0;background:transparent;max-width:min(92vw,560px);width:100%;
+}
+dialog#lightbox::backdrop{background:rgba(18,24,54,.82)}
+.lb-card{background:#fff;border-radius:20px;padding:12px;box-shadow:var(--shadow)}
+.lb-card img{border-radius:12px;width:100%;max-height:76vh;object-fit:contain;background:var(--paper)}
+.lb-card p{font-family:"Baloo 2";color:var(--navy);text-align:center;margin:12px 8px 6px;font-size:1.1rem}
+.lb-close{
+  width:100%;margin-top:8px;background:var(--navy);color:#fff;border:none;border-radius:999px;
+  padding:14px;font-family:"Baloo 2";font-weight:800;font-size:1rem;cursor:pointer;min-height:48px;
+}
+/* mobile 360-430px */
+@media(max-width:480px){
+  .wrap{width:calc(100% - 32px)}
+  section{padding:42px 0}
+  .hero{padding:22px 0 44px}
+  .hero h1{font-size:2.35rem}
+  h2.title{font-size:1.85rem}
+  .price-row{flex-direction:column;align-items:stretch}
+  .price-box{width:100%}
+  .cta{width:100%;min-height:56px;font-size:1.02rem;padding:16px 20px}
+  .dor-card,.step,.fit,.what-box,.offer,.authors{padding:22px}
+  .offer{box-shadow:6px 6px 0 var(--pink)}
+  .step,.dor-card{box-shadow:4px 4px 0 var(--ink)}
+  .seal{gap:6px 14px}
+  .cover-col{max-width:100%}
+  .cover-frame{transform:none}
+  .dor-card:nth-child(odd),.dor-card:nth-child(even){transform:none}
+  .gallery{gap:16px}
+  details summary{font-size:1.05rem;padding:16px}
+  footer a{min-height:40px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<div class="topstrip">Caderno digital em PDF <span class="dot">•</span> <strong>40 páginas ilustradas</strong> <span class="dot">•</span> entrega imediata após a compra</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge"><i></i> Nei Silva e Patrícia Coelho · Instituto Nei Silva</span>
+      <h1 class="display">Você não precisa carregar uma culpa que <span class="hl-pink">não é sua</span></h1>
+      <div class="hand hand-sub">para viver livre e parar de se culpar</div>
+      <p class="lead">Um <strong>caderno de exercícios ilustrado</strong>, com 40 páginas em A4 para imprimir, escrever à mão e se libertar da culpa mórbida. Em cada página, o <strong>Mini Nei e a Mini Patrícia</strong> guiam o caminho com cenas, perguntas e espaços grandes para escrever.</p>
+
+      <div class="price-row">
+        <div class="price-box"><small>Por apenas</small><b><span class="cur">R$</span> 19,00</b></div>
+        <div>
+          <a class="cta" href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+          <div class="micro">Pagamento pela Kiwify. O link de checkout entra nesta página assim que o produto for publicado.</div>
+        </div>
+      </div>
+      <div class="seal"><span>PDF imediato após a compra</span><span>Imprima quantas vezes quiser</span><span>Formato A4</span></div>
+    </div>
+
+    <div class="cover-col">
+      <div class="cover-frame">
+        <div class="tape" aria-hidden="true"></div>
+        <img src="img02.jpg" srcset="img01.jpg 800w, img02.jpg 1240w" sizes="(max-width: 600px) 92vw, 520px" alt="Capa do Caderno de Exercícios para Viver Livre e Parar de se Culpar, com Mini Nei e Mini Patrícia pulando de alegria" fetchpriority="high" loading="eager" decoding="async">
+        <div class="sticker s1">40 páginas<br>100% ilustrado</div>
+        <div class="sticker s2">Para imprimir<br>e escrever à mão</div>
+      </div>
+      <div class="cover-caption"><span class="hand">feito para escrever, riscar, pensar e romper com a culpa que não é sua</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- DOR -->
+  <section aria-labelledby="dor-title">
+    <div class="wrap">
+      <span class="kicker pink">reconhece alguma dessas cenas?</span>
+      <h2 class="title" id="dor-title">A culpa aparece justamente na hora de viver</h2>
+      <p class="section-intro">Não é falta de força. Muitas pessoas aprenderam cedo que viver bem, descansar ou escolher por si precisava de uma explicação. Depois de adultas, o corpo descansa, mas a cabeça continua pedindo desculpa.</p>
+      <div class="dor-grid">
+        <article class="dor-card">
+          <div class="dor-num" style="background:var(--pink)">1</div>
+          <h3>Descansar e se sentir culpado</h3>
+          <p>Tem pessoas que deitam no sofá por dez minutos e já escutam por dentro que deveriam estar fazendo outra coisa. O descanso vira dívida, e o dia de folga termina com a sensação de que algo ficou errado.</p>
+        </article>
+        <article class="dor-card">
+          <div class="dor-num" style="background:var(--teal)">2</div>
+          <h3>Gastar consigo e precisar se explicar</h3>
+          <p>Tem pessoas que compram algo simples para si e já montam a justificativa na cabeça, como se precisassem de autorização para usar o próprio dinheiro. A compra vem, e junto vem o peso.</p>
+        </article>
+        <article class="dor-card">
+          <div class="dor-num" style="background:var(--orange)">3</div>
+          <h3>Dizer não e remoer por dias</h3>
+          <p>Tem pessoas que dizem um não necessário e passam dias revisando a conversa, imaginando a reação do outro e pensando em voltar atrás. O limite foi certo, mas a culpa cobra como se fosse erro.</p>
+        </article>
+        <article class="dor-card">
+          <div class="dor-num" style="background:var(--purple)">4</div>
+          <h3>Estar feliz enquanto alguém da família não está</h3>
+          <p>Tem pessoas que conquistam algo bom e escondem a alegria, com medo de parecer egoístas. A vida anda, mas por dentro fica a sensação de que dar certo é uma forma de abandonar quem ficou para trás.</p>
+        </article>
+      </div>
+      <div class="dor-close">
+        <span class="hand">o problema nem sempre é o que a pessoa fez</span>
+        <p>Muitas vezes, o problema é a culpa que ela aprendeu a carregar por tudo. Este caderno ajuda a enxergar esse padrão, dar nome a ele e começar a romper com a culpa que não é sua, página por página.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE É -->
+  <section aria-labelledby="oque-title" style="padding-top:10px">
+    <div class="wrap">
+      <span class="kicker teal">não é um livro para só ler</span>
+      <h2 class="title" id="oque-title">É um caderno para escrever à mão, enxergar o padrão e romper com a culpa que não é sua</h2>
+      <p class="section-intro">Cada tema vem com explicação simples, cena ilustrada e exercício prático. A lógica é a mesma do trabalho do Instituto Nei Silva: enxergar o padrão, dar nome a ele e romper com a culpa que não é sua. Sem pressa e no ritmo de quem está escrevendo.</p>
+      <div class="what-box">
+        <div class="alert"><strong>Importante:</strong> este é um caderno de exercícios de autoconhecimento. Ele não substitui terapia. Ele ajuda a pessoa a enxergar o que sente, organizar esse sentimento e nomear o que sente, com papel, caneta e tempo.</div>
+        <h3 style="font-family:'Baloo 2';color:var(--navy);font-size:1.4rem;margin:0 0 16px">O que a pessoa vai trabalhar dentro do caderno</h3>
+        <ul class="topics">
+          <li>Culpa e vergonha, e qual é a diferença entre elas</li>
+          <li>Culpa sadia e culpa mórbida, sem confundir as duas</li>
+          <li>Culpabilizadores e a frase que desarma a cobrança</li>
+          <li>Regras pessoais aprendidas na infância</li>
+          <li>A chave de repartição, 100% de cada lado</li>
+          <li>Esferas individual e relacional, o que é de quem</li>
+          <li>Juiz interior e as permissões que faltaram</li>
+          <li>Onipotência ilusória, o peso de achar que controla tudo</li>
+          <li>Teste de realidade, para separar fato de acusação interna</li>
+          <li>Quadro de liberação em 5 colunas e assuntos pendentes</li>
+        </ul>
+        <div style="text-align:center;margin-top:28px">
+          <a class="cta teal" href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section aria-labelledby="como-title" style="padding-top:10px">
+    <div class="wrap">
+      <span class="kicker orange">simples de começar</span>
+      <h2 class="title" id="como-title">Como funciona, em 3 passos</h2>
+      <div class="steps">
+        <article class="step">
+          <div class="n" style="color:var(--pink)">01</div>
+          <h3>Baixe o PDF</h3>
+          <p>Assim que a compra é confirmada na Kiwify, o caderno completo chega no e-mail cadastrado. São 40 páginas em um arquivo só, pronto para abrir no celular ou no computador.</p>
+        </article>
+        <article class="step">
+          <div class="n" style="color:var(--teal)">02</div>
+          <h3>Imprima em A4</h3>
+          <p>O caderno foi feito em formato A4, com letras médias e espaços grandes de escrita. Dá para imprimir tudo de uma vez ou imprimir só a página do exercício do dia.</p>
+        </article>
+        <article class="step">
+          <div class="n" style="color:var(--orange)">03</div>
+          <h3>Escreva à mão, no seu ritmo</h3>
+          <p>Pegue uma caneta e responda com sinceridade. Não existe nota e não existe pressa. Cada página foi desenhada para a pessoa pensar, nomear e fechar um assunto por vez.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR DENTRO -->
+  <section aria-labelledby="dentro-title" style="padding-top:10px">
+    <div class="wrap">
+      <span class="kicker navy">olhe por dentro</span>
+      <h2 class="title" id="dentro-title">Páginas reais do caderno</h2>
+      <p class="section-intro">Nada de maquete. Estas são páginas de verdade, no mesmo padrão da capa: papel quadriculado, ilustração em todas as páginas e o Mini Nei e a Mini Patrícia dentro dos exercícios. Toque em uma página para ampliar.</p>
+      <div class="gallery">
+        <button class="page-card" type="button" data-full="img03.jpg" data-caption="A culpa! Quem nunca sentiu a mordida dela?">
+          <figure style="margin:0">
+            <img src="img01.jpg" srcset="img01.jpg 720w, img03.jpg 1240w" sizes="(max-width: 700px) 92vw, (max-width: 1020px) 45vw, 260px" alt="Página A culpa, com Mini Nei sendo mordido pelo monstrinho da culpa e Mini Patrícia apontando a saída" loading="lazy" decoding="async">
+            <figcaption><span class="zoom">Toque para ampliar</span><b>A culpa!</b><span>Quem nunca sentiu a mordida dela? A página que abre o caderno e já coloca o tema na mesa.</span></figcaption>
+          </figure>
+        </button>
+        <button class="page-card" type="button" data-full="img04.jpg" data-caption="Culpa mórbida: quando a culpa vira prisão">
+          <figure style="margin:0">
+            <img src="img01.jpg" srcset="img01.jpg 720w, img04.jpg 1240w" sizes="(max-width: 700px) 92vw, (max-width: 1020px) 45vw, 260px" alt="Página sobre culpa mórbida, com ilustração e exercícios de escrita" loading="lazy" decoding="async">
+            <figcaption><span class="zoom">Toque para ampliar</span><b>Culpa mórbida</b><span>Quando a culpa deixa de avisar e passa a prender. Exercícios para separar o que é responsabilidade do que é prisão.</span></figcaption>
+          </figure>
+        </button>
+        <button class="page-card" type="button" data-full="img03.jpg" data-caption="A chave de repartição: 100% de cada lado">
+          <figure style="margin:0">
+            <img src="img01.jpg" srcset="img01.jpg 720w, img03.jpg 1240w" sizes="(max-width: 700px) 92vw, (max-width: 1020px) 45vw, 260px" alt="Página da chave de repartição, com Mini Nei e Mini Patrícia explicando a divisão de responsabilidade" loading="lazy" decoding="async">
+            <figcaption><span class="zoom">Toque para ampliar</span><b>Chave de repartição</b><span>A conta que muda tudo nos relacionamentos: cada pessoa responde pela sua parte, por inteiro.</span></figcaption>
+          </figure>
+        </button>
+        <button class="page-card" type="button" data-full="img03.jpg" data-caption="Pausa para relaxar: descansar também é parte do processo">
+          <figure style="margin:0">
+            <img src="img01.jpg" srcset="img01.jpg 720w, img03.jpg 1240w" sizes="(max-width: 700px) 92vw, (max-width: 1020px) 45vw, 260px" alt="Página Pausa para relaxar, com Mini Nei e Mini Patrícia descansando na rede" loading="lazy" decoding="async">
+            <figcaption><span class="zoom">Toque para ampliar</span><b>Pausa para relaxar</b><span>Descansar também é parte do processo. Uma página inteira para respirar no meio do caminho.</span></figcaption>
+          </figure>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA QUEM -->
+  <section aria-labelledby="quem-title" style="padding-top:10px">
+    <div class="wrap">
+      <span class="kicker pink">antes de comprar, confira</span>
+      <h2 class="title" id="quem-title">Para quem é, e para quem não é</h2>
+      <div class="fit-grid">
+        <div class="fit yes">
+          <h3>Este caderno é para quem</h3>
+          <ul>
+            <li>Sente culpa ao descansar, ao gastar consigo, ao dizer não ou ao dar certo na vida.</li>
+            <li>Quer enxergar de onde essa culpa vem, com exercícios guiados e linguagem simples.</li>
+            <li>Gosta de escrever à mão e quer um material bonito, leve e direto para trabalhar por conta própria.</li>
+            <li>Nunca fez terapia e quer um primeiro passo de autoconhecimento, ou já faz e quer um apoio entre uma sessão e outra.</li>
+          </ul>
+        </div>
+        <div class="fit no">
+          <h3>Este caderno não é para quem</h3>
+          <ul>
+            <li>Procura um livro de leitura passiva, sem escrever e sem fazer os exercícios.</li>
+            <li>Espera que um material digital substitua terapia, avaliação ou acompanhamento profissional.</li>
+            <li>Está em crise agora e precisa de atendimento imediato. Nesse caso, o caminho é buscar ajuda profissional direto.</li>
+            <li>Quer uma fórmula pronta. Aqui o trabalho é pessoal, escrito e feito no ritmo de cada um.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="fit-note"><span class="hand">autoconhecimento com papel e caneta</span>Material de autoconhecimento do Instituto Nei Silva. Não substitui terapia.</p>
+    </div>
+  </section>
+
+  <!-- QUEM SÃO -->
+  <section aria-labelledby="autores-title" style="padding-top:10px">
+    <div class="wrap">
+      <div class="authors">
+        <div class="authors-grid">
+          <figure>
+            <img src="img01.jpg" srcset="img01.jpg 720w, img04.jpg 1240w" sizes="(max-width: 900px) 92vw, 460px" alt="Página final do caderno com Mini Nei e Mini Patrícia acenando, com site e redes do Instituto Nei Silva" loading="lazy" decoding="async">
+          </figure>
+          <div>
+            <span class="kicker" style="background:rgba(255,201,60,.2);color:var(--yellow)">quem criou o caderno</span>
+            <h2 class="title" id="autores-title">Nei Silva e <span class="y">Patrícia Coelho</span></h2>
+            <p><strong>Nei Silva e Patrícia Coelho</strong> são terapeutas especialistas em <strong>Terapia Breve com Hipnose</strong> e atuam juntos no <strong>Instituto Nei Silva</strong>, em Maringá-PR, com atendimento presencial e online.</p>
+            <p>Este caderno nasceu do que os dois escutam todos os dias no consultório: pessoas boas, responsáveis e trabalhadoras carregando uma culpa que não é delas. A proposta aqui é levar para o papel esse processo de enxergar a culpa que não é sua, de um jeito leve, ilustrado e possível de fazer em casa.</p>
+            <div class="creds">
+              <span>Terapia Breve com Hipnose</span>
+              <span>Mentoria de casal</span>
+              <span>Mentoria profissional</span>
+            </div>
+            <div class="socials">
+              <a href="https://institutoneisilva.com.br" target="_blank" rel="noopener">institutoneisilva.com.br</a>
+              <a href="https://www.instagram.com/oficialneisilva" target="_blank" rel="noopener">@oficialneisilva</a>
+              <a href="https://www.instagram.com/patriciacoelho.g" target="_blank" rel="noopener">@patriciacoelho.g</a>
+              <a href="https://www.youtube.com/@neisilvaoficial" target="_blank" rel="noopener">YouTube @neisilvaoficial</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section aria-labelledby="oferta-title" style="padding-top:10px">
+    <div class="wrap">
+      <div class="offer">
+        <span class="hand">bora tirar esse peso do papel?</span>
+        <h2 class="title" id="oferta-title">Leve o caderno completo</h2>
+        <div class="offer-price"><small>Caderno digital completo</small><b><span class="cur">R$</span> 19,00</b></div>
+        <p style="font-weight:700;color:var(--muted);margin:0">Pagamento único. Sem mensalidade.</p>
+        <ul>
+          <li>PDF completo com 40 páginas ilustradas em formato A4</li>
+          <li>Exercícios, quadros e espaços grandes para escrever à mão em todas as etapas</li>
+          <li>Mini Nei e Mini Patrícia guiando cada página, do começo ao fechamento</li>
+          <li>Atualizações desta edição incluídas na compra</li>
+          <li>Liberdade para imprimir quantas vezes quiser, para uso pessoal</li>
+        </ul>
+        <a class="cta" href="#" data-buy style="width:100%">QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+        <p class="guarantee">Compra feita pela Kiwify, com entrega do PDF no e-mail logo após a confirmação do pagamento. Guarde o arquivo e imprima quando quiser.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section aria-labelledby="faq-title" style="padding-top:10px">
+    <div class="wrap">
+      <span class="kicker teal">perguntas rápidas</span>
+      <h2 class="title" id="faq-title">Dúvidas de quem vai comprar</h2>
+      <div class="faq-list">
+        <details>
+          <summary>É digital ou físico?</summary>
+          <div class="ans"><p>É digital. Você recebe um PDF completo com 40 páginas em formato A4, feito para imprimir em casa ou na gráfica. Assim você começa na hora e imprime só o que for usar em cada dia.</p></div>
+        </details>
+        <details>
+          <summary>Como eu recebo depois de pagar?</summary>
+          <div class="ans"><p>A compra é feita pela Kiwify. Assim que o pagamento é confirmado, o caderno é liberado na hora e enviado para o e-mail que você cadastrou na compra. É só baixar o PDF e imprimir.</p></div>
+        </details>
+        <details>
+          <summary>Posso imprimir mais de uma vez?</summary>
+          <div class="ans"><p>Pode. O arquivo é seu para uso pessoal, então dá para imprimir o caderno inteiro de novo ou reimprimir só um exercício que você queira refazer depois de um tempo.</p></div>
+        </details>
+        <details>
+          <summary>Serve para quem nunca fez terapia?</summary>
+          <div class="ans"><p>Serve. A linguagem é simples, as cenas são do dia a dia e cada exercício explica o que fazer. Ele é um material de autoconhecimento e não substitui terapia. Quem já está em terapia também pode usar como apoio entre as sessões.</p></div>
+        </details>
+        <details>
+          <summary>Preciso imprimir tudo de uma vez?</summary>
+          <div class="ans"><p>Não precisa. Dá para imprimir o caderno inteiro, montar como um caderno mesmo, ou imprimir página por página, conforme o exercício do dia. O formato A4 funciona nos dois jeitos.</p></div>
+        </details>
+      </div>
+      <div style="text-align:center;margin-top:30px">
+        <a class="cta navy" href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+        <div class="micro" style="text-align:center">PDF imediato após a compra · imprima quantas vezes quiser</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final" style="padding-top:0">
+    <div class="wrap">
+      <span class="hand">Se te chamam de egoísta porque você aprendeu a dizer não, você achou seu bando.</span>
+      <p style="max-width:36rem;margin:14px auto 22px;line-height:1.65;color:#3a405e;font-weight:600">Fotografe o que você aprendeu, compartilhe no Instagram e marque <strong>@oficialneisilva</strong> e <strong>@patriciacoelho.g</strong>. A gente quer ver a sua ruptura.</p>
+      <a class="cta" href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="quote">"Se você não veio de uma família livre, uma família livre precisa vir de você"</p>
+    <div class="cols">
+      <div>
+        <h4>Instituto Nei Silva</h4>
+        <p>Nei Silva e Patrícia Coelho<br>Terapia Breve com Hipnose<br>Maringá-PR e online</p>
+      </div>
+      <div>
+        <h4>Onde encontrar</h4>
+        <a href="https://institutoneisilva.com.br" target="_blank" rel="noopener">institutoneisilva.com.br</a><br>
+        <a href="https://www.instagram.com/oficialneisilva" target="_blank" rel="noopener">Instagram @oficialneisilva</a><br>
+        <a href="https://www.instagram.com/patriciacoelho.g" target="_blank" rel="noopener">Instagram @patriciacoelho.g</a><br>
+        <a href="https://www.youtube.com/@neisilvaoficial" target="_blank" rel="noopener">YouTube @neisilvaoficial</a>
+      </div>
+      <div>
+        <h4>Este produto</h4>
+        <p>Caderno de Exercícios para Viver Livre e Parar de se Culpar<br>PDF digital, 40 páginas, formato A4<br>Material de autoconhecimento. Não substitui terapia.</p>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 Nei Silva e Patrícia Coelho · Instituto Nei Silva. Todos os direitos reservados.<br>
+      Nenhuma parte deste caderno pode ser reproduzida ou compartilhada sem autorização prévia e por escrito dos autores.
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta"><a href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 →</a></div>
+
+<dialog id="lightbox" aria-label="Página ampliada do caderno">
+  <div class="lb-card">
+    <img id="lbImg" alt="Página ampliada do caderno">
+    <p id="lbCaption"></p>
+    <button class="lb-close" type="button" id="lbClose">Fechar</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var sticky = document.getElementById('stickyCta');
+  function onScroll(){
+    if(window.scrollY > 620){ sticky.classList.add('show'); } else { sticky.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  var footerEl = document.querySelector('footer');
+  if(footerEl && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ sticky.classList.add('hide'); } else { sticky.classList.remove('hide'); }
+      });
+    }, {rootMargin:'0px 0px 80px 0px'}).observe(footerEl);
+  }
+
+  var dialog = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbCaption = document.getElementById('lbCaption');
+  var lbClose = document.getElementById('lbClose');
+  document.querySelectorAll('.page-card').forEach(function(card){
+    card.addEventListener('click', function(){
+      var src = card.getAttribute('data-full');
+      var cap = card.getAttribute('data-caption') || '';
+      lbImg.src = src;
+      lbImg.alt = cap;
+      lbCaption.textContent = cap;
+      if(typeof dialog.showModal === 'function'){ dialog.showModal(); }
+    });
+  });
+  lbClose.addEventListener('click', function(){ dialog.close(); });
+  dialog.addEventListener('click', function(e){ if(e.target === dialog){ dialog.close(); } });
+
+  // Checkout Kiwify: o link oficial entra aqui quando o produto for publicado.
+  // Enquanto o href for "#", o clique rola para a oferta e avisa que o checkout está sendo ligado.
+  document.querySelectorAll('[data-buy]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      var href = btn.getAttribute('href');
+      if(!href || href === '#'){
+        e.preventDefault();
+        var offer = document.getElementById('oferta-title');
+        if(offer){ offer.scrollIntoView({behavior:'smooth', block:'center'}); }
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
