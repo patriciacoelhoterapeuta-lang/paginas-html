@@ -399,8 +399,8 @@ dialog#lightbox::backdrop{background:rgba(18,24,54,.82)}
       <div class="price-row">
         <div class="price-box"><small>Por apenas</small><b><span class="cur">R$</span> 19,00</b></div>
         <div>
-          <a class="cta" href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
-          <div class="micro">Pagamento pela Kiwify. O link de checkout entra nesta página assim que o produto for publicado.</div>
+          <a class="cta" href="https://pay.kiwify.com.br/JLp7Z9c" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+          <div class="micro">Pagamento seguro pela Kiwify. Você recebe o PDF no e-mail logo após a confirmação do pagamento.</div>
         </div>
       </div>
       <div class="seal"><span>PDF imediato após a compra</span><span>Imprima quantas vezes quiser</span><span>Formato A4</span></div>
@@ -476,7 +476,7 @@ dialog#lightbox::backdrop{background:rgba(18,24,54,.82)}
           <li>Quadro de liberação em 5 colunas e assuntos pendentes</li>
         </ul>
         <div style="text-align:center;margin-top:28px">
-          <a class="cta teal" href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+          <a class="cta teal" href="https://pay.kiwify.com.br/JLp7Z9c" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -616,7 +616,7 @@ dialog#lightbox::backdrop{background:rgba(18,24,54,.82)}
           <li>Atualizações desta edição incluídas na compra</li>
           <li>Liberdade para imprimir quantas vezes quiser, para uso pessoal</li>
         </ul>
-        <a class="cta" href="#" data-buy style="width:100%">QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+        <a class="cta" href="https://pay.kiwify.com.br/JLp7Z9c" data-buy style="width:100%">QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
         <p class="guarantee">Compra feita pela Kiwify, com entrega do PDF no e-mail logo após a confirmação do pagamento. Guarde o arquivo e imprima quando quiser.</p>
       </div>
     </div>
@@ -650,7 +650,7 @@ dialog#lightbox::backdrop{background:rgba(18,24,54,.82)}
         </details>
       </div>
       <div style="text-align:center;margin-top:30px">
-        <a class="cta navy" href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+        <a class="cta navy" href="https://pay.kiwify.com.br/JLp7Z9c" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
         <div class="micro" style="text-align:center">PDF imediato após a compra · imprima quantas vezes quiser</div>
       </div>
     </div>
@@ -661,7 +661,7 @@ dialog#lightbox::backdrop{background:rgba(18,24,54,.82)}
     <div class="wrap">
       <span class="hand">Se te chamam de egoísta porque você aprendeu a dizer não, você achou seu bando.</span>
       <p style="max-width:36rem;margin:14px auto 22px;line-height:1.65;color:#3a405e;font-weight:600">Fotografe o que você aprendeu, compartilhe no Instagram e marque <strong>@oficialneisilva</strong> e <strong>@patriciacoelho.g</strong>. A gente quer ver a sua ruptura.</p>
-      <a class="cta" href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
+      <a class="cta" href="https://pay.kiwify.com.br/JLp7Z9c" data-buy>QUERO MEU CADERNO POR R$ 19,00 <span aria-hidden="true">→</span></a>
     </div>
   </section>
 </main>
@@ -693,7 +693,7 @@ dialog#lightbox::backdrop{background:rgba(18,24,54,.82)}
   </div>
 </footer>
 
-<div class="sticky-cta" id="stickyCta"><a href="#" data-buy>QUERO MEU CADERNO POR R$ 19,00 →</a></div>
+<div class="sticky-cta" id="stickyCta"><a href="https://pay.kiwify.com.br/JLp7Z9c" data-buy>QUERO MEU CADERNO POR R$ 19,00 →</a></div>
 
 <dialog id="lightbox" aria-label="Página ampliada do caderno">
   <div class="lb-card">
@@ -737,18 +737,7 @@ dialog#lightbox::backdrop{background:rgba(18,24,54,.82)}
   lbClose.addEventListener('click', function(){ dialog.close(); });
   dialog.addEventListener('click', function(e){ if(e.target === dialog){ dialog.close(); } });
 
-  // Checkout Kiwify: o link oficial entra aqui quando o produto for publicado.
-  // Enquanto o href for "#", o clique rola para a oferta e avisa que o checkout está sendo ligado.
-  document.querySelectorAll('[data-buy]').forEach(function(btn){
-    btn.addEventListener('click', function(e){
-      var href = btn.getAttribute('href');
-      if(!href || href === '#'){
-        e.preventDefault();
-        var offer = document.getElementById('oferta-title');
-        if(offer){ offer.scrollIntoView({behavior:'smooth', block:'center'}); }
-      }
-    });
-  });
+  // Botões de compra (data-buy) apontam direto para o checkout oficial na Kiwify.
 })();
 </script>
 </body>
