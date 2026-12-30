@@ -4,7 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <meta name="description" content="O amor não basta. Novo livro de Patrícia Coelho e Claudinei Silva. Versão digital: R$ 49,90." />
+    <meta name="description" content="Você ama, mas a mesma briga sempre volta? Livro digital de Patrícia Coelho e Claudinei Silva, com teste para descobrir o seu papel no triângulo e exercícios para praticar." />
+    <link rel="canonical" href="https://lp.institutoneisilva.com.br/oamornaobasta/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://lp.institutoneisilva.com.br/oamornaobasta/" />
+    <meta property="og:title" content="O Amor Não Basta · Patrícia Coelho e Claudinei Silva" />
+    <meta property="og:description" content="Você ama, mas a mesma briga sempre volta? Livro digital de Patrícia Coelho e Claudinei Silva, com teste para descobrir o seu papel no triângulo e exercícios para praticar." />
+    <meta property="og:image" content="https://lp.institutoneisilva.com.br/oamornaobasta/img/compartilhar.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Capa do livro O Amor Não Basta" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="data:," />
     <title>O Amor Não Basta · Patrícia Coelho e Claudinei Silva</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -83,7 +94,7 @@
       .btn:focus-visible { outline: 2px solid var(--gold-strong); outline-offset: 3px; }
 
       /* ---------- hero ---------- */
-      .hero { padding: 104px 0 128px; overflow: hidden; }
+      .hero { padding: 56px 0 104px; overflow: hidden; }
       .hero-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -99,7 +110,7 @@
         letter-spacing: 0.34em;
         text-transform: uppercase;
         color: var(--gold-strong);
-        margin: 0 0 36px;
+        margin: 0 0 24px;
       }
       .kicker::after {
         content: "";
@@ -111,8 +122,8 @@
       h1 {
         font-family: var(--serif-display);
         font-weight: 500;
-        font-size: clamp(3.4rem, 7.5vw, 5.6rem);
-        line-height: 1.02;
+        font-size: clamp(2.35rem, 4.6vw, 3.6rem);
+        line-height: 1.08;
         margin: 0 0 28px;
         letter-spacing: -0.015em;
         text-wrap: balance;
@@ -436,9 +447,56 @@
       }
       footer p { margin: 0; }
 
+      /* ---------- nome do livro no topo ---------- */
+      .hero-title { font-family: var(--serif-display); font-weight: 600; font-size: clamp(1.45rem, 2.6vw, 1.9rem); line-height: 1.3; color: var(--gold-strong); margin: 0 0 10px; }
+      .parcelas { display: block; margin-top: 4px; font-size: 0.94rem; letter-spacing: 0; color: var(--ink-soft); }
+
+      /* ---------- teste do triângulo ---------- */
+      .papeis { max-width: 800px; margin: 0 auto; }
+      .papel { border-top: 1px solid var(--line); }
+      .papel:last-child { border-bottom: 1px solid var(--line); }
+      .papel summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 6px; font-family: var(--serif-display); font-style: italic; font-size: clamp(1.25rem, 2.6vw, 1.6rem); line-height: 1.4; }
+      .papel summary::-webkit-details-marker { display: none; }
+      .papel summary:focus-visible { outline: 2px solid var(--gold-strong); outline-offset: 2px; }
+      .papel .mark { flex: none; width: 34px; height: 34px; border: 1px solid var(--gold-soft); border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: var(--gold-strong); font-style: normal; font-family: var(--serif-body); font-size: 1.15rem; line-height: 1; transition: transform 0.25s ease; }
+      .papel[open] .mark { transform: rotate(45deg); }
+      .papel-r { padding: 0 6px 32px; max-width: 40em; color: var(--ink-soft); }
+      .papel-r p { margin: 0; }
+      .papel-r .papel-n { font-weight: 600; color: var(--gold-strong); margin-bottom: 6px; }
+
+      /* ---------- capas em traço contínuo ---------- */
+      .traco { overflow-x: auto; background: #f9f8f3; border-block: 1px solid var(--line); scrollbar-width: thin; scrollbar-color: var(--gold-soft) transparent; }
+      .traco:focus-visible { outline: 2px solid var(--gold-strong); outline-offset: -2px; }
+      .traco-fila { display: flex; width: max-content; }
+      .traco-fila img { width: auto; max-width: none; height: clamp(420px, 60vh, 600px); aspect-ratio: 2 / 3; flex: none; }
+      .traco-nav { display: flex; justify-content: center; gap: 14px; margin-top: 22px; }
+      .traco-nav button { width: 48px; height: 48px; border: 1px solid var(--gold-soft); border-radius: 50%; background: transparent; color: var(--gold-strong); font-size: 1.2rem; cursor: pointer; }
+      .traco-nav button:hover { background: var(--card); }
+      .traco-nav button:focus-visible { outline: 2px solid var(--gold-strong); outline-offset: 2px; }
+      .trecho { max-width: 700px; margin: 88px auto 0; }
+      .trecho figcaption { font-family: var(--serif-display); font-size: 1.5rem; font-weight: 500; margin-bottom: 20px; }
+      .trecho blockquote { margin: 0; color: var(--ink-soft); }
+      .trecho blockquote p { margin: 0 0 1.1em; }
+      .trecho blockquote p:last-child { margin: 0; font-family: var(--serif-display); font-style: italic; font-size: 1.35rem; line-height: 1.5; color: var(--ink); }
+
+      /* ---------- oferta ---------- */
+      .oferta { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px; max-width: 1000px; margin: 0 auto; align-items: center; }
+      .oferta ul { list-style: none; margin: 0; padding: 0; }
+      .oferta li { padding: 18px 0; border-top: 1px solid #ddd4ba; line-height: 1.55; }
+      .oferta li:last-child { border-bottom: 1px solid #ddd4ba; }
+      .oferta-preco { background: var(--card); padding: 40px 34px; text-align: center; box-shadow: var(--shadow-photo); }
+      .oferta-preco p { margin: 0 0 22px; color: var(--ink-soft); font-size: 1rem; line-height: 1.6; }
+      .oferta-preco .valor { font-family: var(--serif-display); font-size: 3rem; font-weight: 600; line-height: 1.1; color: var(--gold-strong); margin-bottom: 10px; }
+      .oferta-preco .btn { width: 100%; padding-inline: 20px; }
+      .oferta-preco .garantia { margin: 24px 0 0; }
+      .garantia strong { color: var(--ink); }
+
+      /* ---------- botão fixo no celular ---------- */
+      .barra { display: none; }
+
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
-        .btn, .faq .mark { transition: none; }
+        .btn, .faq .mark, .papel .mark { transition: none; }
       }
 
       /* ---------- mobile ---------- */
@@ -456,6 +514,27 @@
         .highlight { margin-top: 72px; }
         .btn { width: 100%; }
         .hero .btn { width: auto; }
+        .hero { padding: 36px 0 72px; }
+        .hero-grid { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+        .hero-text { display: contents; }
+        .hero-grid > *, .hero-text > * { order: 3; }
+        .hero-text > .kicker, .hero-text > h1, .hero-text > .hero-title { order: 1; }
+        .hero-grid > .book-figure { order: 2; margin: 6px 0 26px; }
+        .hero .kicker { margin-bottom: 18px; letter-spacing: 0.2em; }
+        .hero .kicker::after { display: none; }
+        .book-figure::before { width: 270px; }
+        .hero h1 { margin-bottom: 14px; }
+        .hero .hero-body { order: 5; margin: 34px 0 0; }
+        .hero .hero-sub { margin-bottom: 20px; }
+        .hero .book3d { --t: 22px; width: min(46vw, 230px); }
+        .oferta { grid-template-columns: 1fr; gap: 44px; }
+        .trecho { margin-top: 64px; }
+        .barra:not([hidden]) { display: flex; position: fixed; z-index: 20; inset: auto 0 0 0; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 20px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--card); border-top: 1px solid var(--line); box-shadow: 0 -10px 30px rgba(74, 60, 28, 0.12); }
+        .barra p { margin: 0; line-height: 1.2; }
+        .barra strong { display: block; font-family: var(--serif-display); font-size: 1.3rem; color: var(--gold-strong); }
+        .barra span { font-size: 0.85rem; color: var(--ink-soft); }
+        .barra .btn { width: auto; min-height: 50px; padding: 12px 28px; }
+        footer { padding-bottom: 110px; }
       }
       @media (max-width: 480px) {
         .hero .btn { width: 100%; }
@@ -467,19 +546,20 @@
     <!-- 1. HERO -->
     <header class="hero">
       <div class="wrap hero-grid">
-        <div>
+        <div class="hero-text">
           <p class="kicker">
             <span class="tri" aria-hidden="true">
               <svg width="20" height="18" viewBox="0 0 20 18" fill="none"><path d="M10 1.5 L18.5 16.5 L1.5 16.5 Z" stroke="#a97f2f" stroke-width="1.2"/><circle cx="10" cy="1.5" r="1.6" fill="#a97f2f"/><circle cx="1.5" cy="16.5" r="1.6" fill="#a97f2f"/><circle cx="18.5" cy="16.5" r="1.6" fill="#a97f2f"/></svg>
             </span>
             Novo lançamento · Livro
           </p>
-          <h1>O amor não basta.</h1>
+          <h1>Você ama, mas a mesma briga sempre volta?</h1>
+          <p class="hero-title">O Amor Não Basta</p>
           <p class="hero-sub">Por que relacionamentos saudáveis começam muito antes do encontro entre duas pessoas.</p>
           <p class="hero-body">Amor não é só sentimento. Amor é comportamento. Amor é como a pessoa se sente quando abre os olhos e vê você na frente dela. Quem diz que ama, mas o outro não se sente amado, não entregou amor.</p>
-          <p class="hero-price">Versão digital:<strong>R$ 49,90</strong>.</p>
+          <p class="hero-price">Versão digital:<strong>R$ 49,90</strong><span class="parcelas">ou em até 12x de R$ 5,16 no cartão (total de R$ 61,92)</span></p>
           <a class="btn" href="https://pay.kiwify.com.br/6j4AQ1k">Comprar meu livro</a>
-          <p class="hero-note">Acesso digital imediato. Em breve também na Amazon Brasil, em versão física.</p>
+          <p class="hero-note">Acesso por e-mail assim que o pagamento é confirmado. Você tem 7 dias para desistir e receber o valor de volta.</p>
         </div>
         <figure class="book-figure">
           <div class="book3d">
@@ -495,6 +575,37 @@
         </figure>
       </div>
     </header>
+
+    <!-- TESTE DO TRIÂNGULO -->
+    <section id="teste">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="tri" aria-hidden="true">
+            <svg width="30" height="27" viewBox="0 0 20 18" fill="none"><path d="M10 1.5 L18.5 16.5 L1.5 16.5 Z" stroke="#a97f2f" stroke-width="1"/><circle cx="10" cy="1.5" r="1.6" fill="#a97f2f"/><circle cx="1.5" cy="16.5" r="1.6" fill="#a97f2f"/><circle cx="18.5" cy="16.5" r="1.6" fill="#a97f2f"/></svg>
+          </span>
+          <h2>Qual destas frases parece mais com você?</h2>
+        </div>
+        <div class="sec-intro">
+          <p>São três das 15 afirmações do teste que está no livro. Toque naquela em que você se reconhece.</p>
+        </div>
+        <div class="papeis">
+          <details class="papel">
+            <summary><span>“Tenho a sensação de que a vida é injusta comigo.”</span><span class="mark" aria-hidden="true">+</span></summary>
+            <div class="papel-r"><p class="papel-n">Um jeito de entrar como Vítima</p><p>Sente que tudo acontece com ela, sofre e espera que alguém resolva. Não por maldade: por ter aprendido que sofrer é o jeito de ser cuidada.</p></div>
+          </details>
+          <details class="papel">
+            <summary><span>“Costumo me colocar em segundo plano para ajudar as pessoas ao meu redor.”</span><span class="mark" aria-hidden="true">+</span></summary>
+            <div class="papel-r"><p class="papel-n">Um jeito de entrar como Salvador</p><p>Resolve a vida de todo mundo e carrega o que não é dele. Depois cobra, em silêncio, o reconhecimento que nunca pediu em voz alta.</p></div>
+          </details>
+          <details class="papel">
+            <summary><span>“Quando alguém falha ou erra, tenho dificuldade em não apontar ou corrigir.”</span><span class="mark" aria-hidden="true">+</span></summary>
+            <div class="papel-r"><p class="papel-n">Um jeito de entrar como Perseguidor</p><p>Cobra, critica, acusa. Por baixo da cobrança, quase sempre existe uma dor que ele não sabe pedir de outro jeito.</p></div>
+          </details>
+        </div>
+        <p class="closing-line">Todo mundo passa pelos três papéis, às vezes numa única conversa. O teste completo mostra em qual deles você entra com mais frequência.</p>
+        <div class="mid-cta"><a class="btn" href="https://pay.kiwify.com.br/6j4AQ1k">Quero fazer o teste completo</a></div>
+      </div>
+    </section>
 
     <!-- 2. PARA QUEM -->
     <section class="section-soft">
@@ -578,8 +689,55 @@
       </div>
     </section>
 
+    <!-- POR DENTRO DO LIVRO -->
+    <section class="section-soft dentro">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="tri" aria-hidden="true">
+            <svg width="30" height="27" viewBox="0 0 20 18" fill="none"><path d="M10 1.5 L18.5 16.5 L1.5 16.5 Z" stroke="#a97f2f" stroke-width="1"/><circle cx="10" cy="1.5" r="1.6" fill="#a97f2f"/><circle cx="1.5" cy="16.5" r="1.6" fill="#a97f2f"/><circle cx="18.5" cy="16.5" r="1.6" fill="#a97f2f"/></svg>
+          </span>
+          <h2>Um traço que começa no capítulo 1 e só termina no 12</h2>
+        </div>
+        <div class="sec-intro">
+          <p>Cada capítulo abre com um desenho que conta a sua história. A linha é a mesma do começo ao fim. Deslize para acompanhar.</p>
+        </div>
+      </div>
+      <div class="traco" tabindex="0" role="region" aria-label="Capas desenhadas dos 12 capítulos, deslize para o lado">
+        <div class="traco-fila">
+          <img src="img/capitulo-01.webp" alt="Capa desenhada do capítulo 1: O amor que não basta" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-02.webp" alt="Capa desenhada do capítulo 2: O relacionamento começa aqui" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-03.webp" alt="Capa desenhada do capítulo 3: A Regra 90/10" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-04.webp" alt="Capa desenhada do capítulo 4: Padrões emocionais e feridas do passado" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-05.webp" alt="Capa desenhada do capítulo 5: O Triângulo Dramático" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-06.webp" alt="Capa desenhada do capítulo 6: O amor como escolha" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-07.webp" alt="Capa desenhada do capítulo 7: Cura emocional antes do relacionamento" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-08.webp" alt="Capa desenhada do capítulo 8: Relacionamentos abusivos e disfuncionais" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-09.webp" alt="Capa desenhada do capítulo 9: A tomada de decisão" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-10.webp" alt="Capa desenhada do capítulo 10: Comunicação consciente e limites saudáveis" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-11.webp" alt="Capa desenhada do capítulo 11: Dependência emocional e autonomia" width="600" height="900" loading="lazy" />
+          <img src="img/capitulo-12.webp" alt="Capa desenhada do capítulo 12: O caminho para relacionamentos extraordinários" width="600" height="900" loading="lazy" />
+        </div>
+      </div>
+      <div class="traco-nav">
+        <button type="button" data-dir="-1" aria-label="Capítulos anteriores">←</button>
+        <button type="button" data-dir="1" aria-label="Próximos capítulos">→</button>
+      </div>
+      <div class="wrap">
+        <figure class="trecho">
+          <figcaption>Um trecho do capítulo 1</figcaption>
+          <blockquote>
+            <p>Muitas vezes, o que chamamos de amor vem misturado com medo. Medo de ficar sozinho, de não ser escolhido, de ser esquecido, de perder importância na vida de alguém. E, quando esse medo entra na relação sem ser percebido, ele começa a alterar a maneira como interpretamos tudo. Uma demora para responder passa a parecer desinteresse. Um momento de silêncio vira ameaça. A necessidade de espaço do outro começa a ser sentida como rejeição.</p>
+            <p>A partir daí, a relação deixa de ser apenas um encontro entre duas pessoas e começa a se transformar em uma tentativa constante de confirmação. A pessoa precisa ouvir, ver, testar e medir o amor do outro o tempo todo, não porque o amor necessariamente esteja ausente, mas porque por dentro existe uma insegurança antiga tentando encontrar garantia no comportamento de alguém.</p>
+            <p>É nesse ponto que o amor começa a carregar um peso que ele não foi feito para carregar.</p>
+          </blockquote>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS: seção ainda sem conteúdo. Só entra com depoimento real e autorização por escrito de quem leu. -->
+
     <!-- 4. SOBRE OS AUTORES -->
-    <section class="section-soft">
+    <section>
       <div class="wrap">
         <div class="authors-grid">
           <figure class="authors-photo reveal">
@@ -590,6 +748,33 @@
             <p><span class="names">Patrícia Coelho e Claudinei Silva</span> são terapeutas com vasta experiência em relacionamentos disfuncionais, padrões emocionais, ansiedade e comportamento humano, fundadores do Instituto Nei Silva.</p>
             <p>Antes de construírem a relação que vivem hoje, os dois também atravessaram divórcios, reconstruções pessoais e processos profundos de olhar para a própria história. Este livro não nasce apenas da teoria clínica. Nasce da experiência real de quem precisou fazer, na própria vida, o que agora ensina.</p>
             <p>Eles não escrevem sobre amor idealizado. Escrevem sobre o amor que precisa de consciência para não adoecer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE VEM NO LIVRO -->
+    <section id="oferta" class="section-soft">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="tri" aria-hidden="true">
+            <svg width="30" height="27" viewBox="0 0 20 18" fill="none"><path d="M10 1.5 L18.5 16.5 L1.5 16.5 Z" stroke="#a97f2f" stroke-width="1"/><circle cx="10" cy="1.5" r="1.6" fill="#a97f2f"/><circle cx="1.5" cy="16.5" r="1.6" fill="#a97f2f"/><circle cx="18.5" cy="16.5" r="1.6" fill="#a97f2f"/></svg>
+          </span>
+          <h2>O que vem no seu livro</h2>
+        </div>
+        <div class="oferta">
+          <ul>
+            <li>Livro digital com 12 capítulos e mais de 150 páginas</li>
+            <li>O teste “Descubra o seu papel no triângulo”, com 15 afirmações e a leitura do resultado</li>
+            <li>A Regra 90/10, contada a partir de uma história real da casa dos autores</li>
+            <li>Exercícios “Para praticar”, para fazer por escrito, sozinha ou a dois</li>
+            <li>12 capas desenhadas, uma para cada capítulo</li>
+          </ul>
+          <div class="oferta-preco">
+            <p class="valor">R$ 49,90</p>
+            <p>Pix, boleto ou cartão. No cartão, em até 12x de R$ 5,16 (total de R$ 61,92).</p>
+            <a class="btn" href="https://pay.kiwify.com.br/6j4AQ1k">Comprar meu livro</a>
+            <p class="garantia"><strong>7 dias para decidir.</strong> Se o livro não for para você, peça o reembolso em até 7 dias da compra e receba o valor de volta.</p>
           </div>
         </div>
       </div>
@@ -611,7 +796,11 @@
           </details>
           <details>
             <summary>Como vou receber o livro?<span class="mark" aria-hidden="true">+</span></summary>
-            <div class="answer"><p>Após a compra, você recebe as instruções de acesso ao livro digital pelo canal definido na página de pagamento.</p></div>
+            <div class="answer"><p>Pelo e-mail informado na compra. A mensagem chega assim que o pagamento é confirmado. No boleto, a confirmação pode levar até 2 dias úteis. Se não encontrar, confira o spam e a aba Promoções.</p></div>
+          </details>
+          <details>
+            <summary>E se eu me arrepender da compra?<span class="mark" aria-hidden="true">+</span></summary>
+            <div class="answer"><p>Você tem 7 dias, a partir da compra, para pedir o reembolso e receber o valor de volta. O pedido é feito em <a href="https://reembolso.kiwify.com.br">reembolso.kiwify.com.br</a>, com o mesmo e-mail usado no pagamento.</p></div>
           </details>
           <details>
             <summary>O livro é apenas para casais?<span class="mark" aria-hidden="true">+</span></summary>
@@ -640,14 +829,43 @@
         <p class="strong-line reveal">Amar alguém pode fazer parte da sua vida. Mas não deveria custar a sua própria identidade.</p>
         <div class="reveal">
           <a class="btn" href="https://pay.kiwify.com.br/6j4AQ1k">Comprar versão digital por R$ 49,90</a>
-          <p class="final-note">Acesso digital. Versão física em breve na Amazon Brasil.</p>
+          <p class="final-note">Acesso digital, com 7 dias para desistir. Versão física em breve na Amazon Brasil.</p>
         </div>
       </div>
     </section>
+
+    <!-- botão fixo no celular: aparece quando nenhum outro botão de compra está na tela -->
+    <div class="barra" id="barra" hidden>
+      <p><strong>R$ 49,90</strong><span>livro digital</span></p>
+      <a class="btn" href="https://pay.kiwify.com.br/6j4AQ1k">Comprar</a>
+    </div>
 
     <footer>
       <p>© 2026 Patrícia Coelho e Claudinei Silva. Todos os direitos reservados.</p>
     </footer>
 
+    <script>
+      (function () {
+        var barra = document.getElementById("barra");
+        if ("IntersectionObserver" in window) {
+          var visiveis = new Set();
+          var obs = new IntersectionObserver(function (itens) {
+            itens.forEach(function (e) {
+              if (e.isIntersecting) visiveis.add(e.target); else visiveis.delete(e.target);
+            });
+            barra.hidden = visiveis.size > 0;
+          });
+          document.querySelectorAll("a.btn").forEach(function (b) {
+            if (!barra.contains(b)) obs.observe(b);
+          });
+        }
+        var faixa = document.querySelector(".traco");
+        document.querySelectorAll(".traco-nav button").forEach(function (b) {
+          b.addEventListener("click", function () {
+            faixa.scrollBy({ left: b.dataset.dir * faixa.clientWidth * 0.8, behavior: "smooth" });
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
