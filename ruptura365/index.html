@@ -426,13 +426,13 @@ footer{background:#faf7f2}
 .vit-k{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:#c9a24a;font-weight:600;margin:0 0 12px}
 .vit h2{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2;color:#f3ecd9;margin:0 0 10px}
 .vit-s{color:#c9c0ab;margin:0 0 6px}
-.vit-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:18px 24px 14px;scrollbar-width:none}
+.vit-row{display:flex;gap:16px;max-width:1100px;margin:0 auto;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:18px 24px 14px;scrollbar-width:none}
 .vit-row::-webkit-scrollbar{display:none}
-.vit-row figure{flex:0 0 min(46%,230px);margin:0;scroll-snap-align:center;text-align:left}
+.vit-row figure{flex:0 0 calc((100% - 48px - 3*16px)/4);min-width:0;margin:0;scroll-snap-align:center;text-align:left}
 .vit-row img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;border-radius:8px;border:1px solid #4a3b1c;box-shadow:0 24px 40px -18px rgba(0,0,0,.8),0 0 0 1px rgba(201,162,74,.12)}
 .vit-row figcaption{padding:10px 2px 0}.vit-row b{display:block;font-weight:600;font-size:.95rem;color:#f3ecd9}.vit-row span{font-size:.8rem;color:#a39a82}
 .vit-hint{font-size:.8rem;opacity:.6;margin:4px 0 0;letter-spacing:.08em}
-@media(min-width:900px){.vit-row{justify-content:flex-start;padding-left:max(24px,calc((100vw - 1080px)/2))}}
+@media(max-width:700px){.vit-row{gap:10px;padding:18px 16px 14px}.vit-row figure{flex:0 0 calc((100% - 32px - 3*10px)/4)}.vit-row b{font-size:.62rem;line-height:1.25}.vit-row span{display:none}.vit-row img{border-radius:5px}}
 </style>
   <!-- Meta Pixel Code -->
 <script>
