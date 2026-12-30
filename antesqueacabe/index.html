@@ -256,5 +256,16 @@ footer{padding:36px 0;text-align:center;font-size:.9rem;color:var(--mute)}
 (function(){var bar=document.getElementById('bar'),o=document.getElementById('oferta');
 if('IntersectionObserver' in window){new IntersectionObserver(function(e){bar.classList.toggle('hide',e[0].isIntersecting)},{threshold:.15}).observe(o);}})();
 </script>
+<script id="auto-carrossel">
+(function(){var S=['.ps-grid','.ps-media','.rev','.media','.mods','.traco'];
+function init(el){if(el.scrollWidth<=el.clientWidth+8)return;var kids=[].slice.call(el.children).filter(function(k){return k.offsetWidth>0});if(kids.length<2)return;
+var i=0,paused=false,vis=false,t;
+function go(){if(paused||!vis)return;i=(i+1)%kids.length;var k=kids[i];var left=k.offsetLeft-(el.clientWidth-k.offsetWidth)/2-el.offsetLeft+el.offsetLeft;el.scrollTo({left:Math.max(0,k.offsetLeft-el.firstElementChild.offsetLeft-(el.clientWidth-k.offsetWidth)/2),behavior:'smooth'})}
+function pause(){paused=true;clearTimeout(t);t=setTimeout(function(){paused=false;var c=el.scrollLeft+el.clientWidth/2,b=0,d=1e9;kids.forEach(function(k,n){var m=Math.abs(k.offsetLeft-el.firstElementChild.offsetLeft+k.offsetWidth/2-c);if(m<d){d=m;b=n}});i=b},4000)}
+['touchstart','pointerdown','wheel','mouseenter'].forEach(function(e){el.addEventListener(e,pause,{passive:true})});
+if('IntersectionObserver'in window){new IntersectionObserver(function(x){vis=x[0].isIntersecting},{threshold:.3}).observe(el)}else vis=true;
+setInterval(go,1500)}
+window.addEventListener('load',function(){S.forEach(function(s){[].forEach.call(document.querySelectorAll(s),init)})})})();
+</script>
 </body>
 </html>
