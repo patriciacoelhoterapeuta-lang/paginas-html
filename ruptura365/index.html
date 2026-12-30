@@ -398,6 +398,17 @@ footer{background:#faf7f2}
 .modal{background:rgba(34,30,22,.7)}
 .items .num{-webkit-text-stroke:1.2px #a97f2f}
 @media(max-width:860px){.hero-art::after{background:linear-gradient(0deg,#faf7f2 2%,transparent 40%)}.hero-copy{padding:36px 22px 56px}.hero-art{min-height:300px;height:40vh}}
+.hero{background:#faf7f2}
+.hero-grid{max-width:1120px;margin:0 auto;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;min-height:0;align-items:center;padding:56px 24px}
+.hero-copy{padding:0!important;max-width:none}
+.hero-name{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:14px 0 18px;white-space:nowrap}
+.hero h1{font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.15}
+.hero-sub{font-size:1.08rem;margin-top:20px}
+.hero-price{margin:26px 0 18px}
+.hero-art{min-height:0!important;height:auto!important;aspect-ratio:4/5;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(74,60,28,.45)}
+.hero-art::after{display:none!important}
+.hero-art img{object-position:50% 30%;filter:none}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr!important;gap:28px;padding:20px 20px 44px}.hero-art{order:-1;aspect-ratio:4/3;height:auto!important}.hero-copy{padding:0!important}.hero h1{font-size:clamp(2rem,9vw,2.6rem)}.hero-copy .btn{width:100%}}
 </style>
   <!-- Meta Pixel Code -->
 <script>
