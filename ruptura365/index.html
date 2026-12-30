@@ -421,6 +421,18 @@ footer{background:#faf7f2}
 .hero-art .hv .dev-phone{position:absolute;width:22%;left:-2%;bottom:-6px;transform:rotate(-3.4deg);filter:drop-shadow(20px 30px 34px rgba(0,0,0,.65))}
 .hero-grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr)}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr!important}.hero-art{order:2;padding:0 6px}.hero-copy{order:1}.hero-art .hv{padding-bottom:20px}}
+.vit{background:#0f0d09;color:#ece5d3;padding:8px 0 56px;border-bottom:1px solid #33291a;text-align:center}
+.vit-w{max-width:760px;margin:0 auto;padding:36px 24px 6px}
+.vit-k{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:#c9a24a;font-weight:600;margin:0 0 12px}
+.vit h2{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2;color:#f3ecd9;margin:0 0 10px}
+.vit-s{color:#c9c0ab;margin:0 0 6px}
+.vit-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:18px 24px 14px;scrollbar-width:none}
+.vit-row::-webkit-scrollbar{display:none}
+.vit-row figure{flex:0 0 min(46%,230px);margin:0;scroll-snap-align:center;text-align:left}
+.vit-row img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;border-radius:8px;border:1px solid #4a3b1c;box-shadow:0 24px 40px -18px rgba(0,0,0,.8),0 0 0 1px rgba(201,162,74,.12)}
+.vit-row figcaption{padding:10px 2px 0}.vit-row b{display:block;font-weight:600;font-size:.95rem;color:#f3ecd9}.vit-row span{font-size:.8rem;color:#a39a82}
+.vit-hint{font-size:.8rem;opacity:.6;margin:4px 0 0;letter-spacing:.08em}
+@media(min-width:900px){.vit-row{justify-content:flex-start;padding-left:max(24px,calc((100vw - 1080px)/2))}}
 </style>
   <!-- Meta Pixel Code -->
 <script>
@@ -463,6 +475,8 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
         </div>
       </div>
     </header>
+<section class="vit" id="por-dentro"><div class="vit-w"><p class="vit-k">Por dentro da área de membros</p><h2>É assim que a sua experiência começa</h2><p class="vit-s">Cursos, aulas e materiais em capas, do jeito que você encontra ao entrar. Novos conteúdos toda semana.</p></div><div class="vit-row"><figure><img loading="lazy" src="https://aws-assets.kiwify.com.br/IxKSdOh5s4PhpPf/c1_1d770377aed1abb0f309ffa392bf64ca.jpg" alt="Capa Jornada Ruptura"><figcaption><b>Jornada Ruptura</b><span>Padrões, hábitos e prática diária</span></figcaption></figure><figure><img loading="lazy" src="https://aws-assets.kiwify.com.br/IxKSdOh5s4PhpPf/c3_40bc172779c7b835d47327638816c4de.jpg" alt="Capa Produtividade & Hábitos"><figcaption><b>Produtividade & Hábitos</b><span>Tempo, rotina e ação</span></figcaption></figure><figure><img loading="lazy" src="https://aws-assets.kiwify.com.br/IxKSdOh5s4PhpPf/c4_6edbd3cb89b092232b377cc326f500a4.jpg" alt="Capa Inteligência Emocional"><figcaption><b>Inteligência Emocional</b><span>Aulas e palestras</span></figcaption></figure><figure><img loading="lazy" src="https://aws-assets.kiwify.com.br/IxKSdOh5s4PhpPf/m-relacionamento-amar_12a886ef7666529e49b42be6fc3d39ff.jpg" alt="Capa Amar sem se perder"><figcaption><b>Amar sem se perder</b><span>Relacionamento e Comunicação</span></figcaption></figure><figure><img loading="lazy" src="https://aws-assets.kiwify.com.br/IxKSdOh5s4PhpPf/m-relacionamento-liberte-se_5bea115e792b2fc99c3b673239ef8960.jpg" alt="Capa Liberte-se da armadura emocional"><figcaption><b>Liberte-se da armadura emocional</b><span>Relacionamento e Comunicação</span></figcaption></figure><figure><img loading="lazy" src="https://aws-assets.kiwify.com.br/IxKSdOh5s4PhpPf/m-relacionamento-perguntas_66fce00318d99d0c070c17351b43dd9d.jpg" alt="Capa Perguntas & Respostas"><figcaption><b>Perguntas & Respostas</b><span>Relacionamento e Comunicação</span></figcaption></figure><figure><img loading="lazy" src="https://aws-assets.kiwify.com.br/IxKSdOh5s4PhpPf/m-relacionamento-aulas_f2ade9376f23b38969f7bbc1fac85aa9.jpg" alt="Capa Aulas & Palestras"><figcaption><b>Aulas & Palestras</b><span>Relacionamento e Comunicação</span></figcaption></figure></div><p class="vit-hint">← arraste para ver mais →</p></section>
+
 
     <main>
       <!-- 2. DOR -->
@@ -895,7 +909,7 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
       })();
     </script>
   <script id="auto-carrossel">
-(function(){var S=['.ps-grid','.ps-media','.rev','.media','.mods','.traco'];
+(function(){var S=['.ps-grid','.ps-media','.rev','.media','.mods','.traco','.vit-row'];
 function init(el){if(el.scrollWidth<=el.clientWidth+8)return;var kids=[].slice.call(el.children).filter(function(k){return k.offsetWidth>0});if(kids.length<2)return;
 var i=0,paused=false,vis=false,t;
 function go(){if(paused||!vis)return;i=(i+1)%kids.length;var k=kids[i];var left=k.offsetLeft-(el.clientWidth-k.offsetWidth)/2-el.offsetLeft+el.offsetLeft;el.scrollTo({left:Math.max(0,k.offsetLeft-el.firstElementChild.offsetLeft-(el.clientWidth-k.offsetWidth)/2),behavior:'smooth'})}
