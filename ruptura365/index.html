@@ -3,437 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
     <title>Ruptura 365</title>
-    <meta name="description" content="Área de membros do Instituto Nei Silva. Um ano de trabalho na sua família, no seu relacionamento e na sua autonomia, um dia de cada vez. R$ 49,90 por mês." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
-    <style>
-      :root {
-        --stone-950: #0c0b09;
-        --stone-900: #12100d;
-        --stone-850: #171410;
-        --stone-800: #1d1913;
-        --stone-700: #2a251c;
-        --line: #33291a;
-        --gold: #c9a24a;
-        --gold-bright: #e6c56e;
-        --gold-deep: #9a7a2e;
-        --ink: #ece5d3;
-        --ink-soft: #c9c0ab;
-        --ink-mute: #948b74;
-        --paper: #f8f5ee;
-        --paper-card: #fffefb;
-        --line-light: #e0d7bf;
-        --ink-dark: #211b10;
-        --ink-dark-soft: #57503e;
-        --gold-ink: #7c5f14;
-        --kiwi: #00c968;
-        --kiwi-bright: #00e676;
-        --serif: "Spectral", Georgia, "Times New Roman", serif;
-        --display: "Cinzel", "Spectral", Georgia, serif;
-        --bottom-padding: 0px;
-      }
-      * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
-      body {
-        margin: 0;
-        background: var(--stone-950);
-        color: var(--ink);
-        font-family: var(--serif);
-        font-weight: 300;
-        font-size: 1.125rem;
-        line-height: 1.65;
-        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
-        -webkit-font-smoothing: antialiased;
-      }
-      ::selection { background: var(--gold); color: #14100a; }
-      img { max-width: 100%; display: block; }
-      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
-      .narrow { max-width: 760px; margin: 0 auto; padding: 0 24px; }
-
-      /* ---------- textura de pedra ---------- */
-      .stone-bg {
-        background:
-          radial-gradient(1100px 500px at 85% -10%, rgba(201,162,74,.10), transparent 60%),
-          radial-gradient(800px 600px at -10% 30%, rgba(201,162,74,.05), transparent 55%),
-          linear-gradient(180deg, #100e0b 0%, var(--stone-950) 40%);
-      }
-      .grain { position: relative; }
-      .grain::after {
-        content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
-      }
-
-      /* ---------- tipografia ---------- */
-      .display { font-family: var(--display); font-weight: 600; letter-spacing: .04em; }
-      h1, h2, h3 { margin: 0; font-weight: 500; }
-      .gold { color: var(--gold-bright); }
-      .rule { width: 56px; height: 2px; background: linear-gradient(90deg, var(--gold), transparent); border: 0; margin: 0; }
-      .rule-center { margin: 0 auto; background: linear-gradient(90deg, transparent, var(--gold), transparent); width: 120px; }
-
-      /* ---------- botões ---------- */
-      .btn {
-        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-        min-height: 56px; padding: 16px 36px;
-        font-family: var(--display); font-weight: 700; font-size: .95rem; letter-spacing: .14em;
-        color: #171204; text-decoration: none; text-align: center;
-        background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 55%, var(--gold-deep) 100%);
-        border: 1px solid #e8cd7d; border-radius: 3px;
-        box-shadow: 0 10px 30px rgba(201,162,74,.22), inset 0 1px 0 rgba(255,255,255,.35);
-        transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
-      }
-      .btn:hover { filter: brightness(1.07); transform: translateY(-2px); box-shadow: 0 16px 38px rgba(201,162,74,.3), inset 0 1px 0 rgba(255,255,255,.35); }
-      .btn:active { transform: translateY(0); }
-      .btn:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
-      .price-line { font-family: var(--display); font-weight: 600; letter-spacing: .06em; color: var(--gold-bright); }
-
-      /* ---------- HERO ---------- */
-      .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
-      .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: stretch; min-height: 92vh; }
-      .hero-copy { display: flex; flex-direction: column; justify-content: center; padding: 72px 24px 72px max(24px, calc((100vw - 1060px) / 2 + 24px)); max-width: 640px; }
-      .hero-name { font-size: clamp(1.6rem, 4vw, 2.4rem); color: var(--ink); margin: 18px 0 26px; }
-      .hero-name .n365 { color: var(--gold-bright); }
-      .hero h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.14; font-weight: 500; }
-      .hero h1 em { font-style: italic; color: var(--gold-bright); }
-      .hero-sub { margin: 26px 0 0; font-size: 1.16rem; color: var(--ink-soft); max-width: 34rem; }
-      .hero-price { margin: 34px 0 22px; font-size: 1.5rem; }
-      .hero-art { position: relative; min-height: 420px; }
-      .hero-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
-      .hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--stone-950) 0%, transparent 26%), linear-gradient(0deg, var(--stone-950) 0%, transparent 22%), linear-gradient(180deg, rgba(12,11,9,.35) 0%, transparent 30%); }
-      .hero-tag { font-family: var(--display); font-size: .78rem; letter-spacing: .34em; color: var(--gold); font-weight: 600; }
-
-      /* ---------- seções ---------- */
-      section { padding: 96px 0; }
-      .sec-head { font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.22; margin: 20px 0 8px; }
-      .sec-head em { font-style: italic; color: var(--gold-bright); }
-      .lead { font-size: 1.22rem; color: var(--ink); }
-      p { margin: 0 0 20px; }
-      .soft { color: var(--ink-soft); }
-      .alt { background: var(--stone-900); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-
-      /* ---------- seções claras (branco intercalado) ---------- */
-      .light {
-        background:
-          radial-gradient(900px 420px at 90% -10%, rgba(201,162,74,.14), transparent 60%),
-          radial-gradient(700px 500px at -10% 110%, rgba(201,162,74,.08), transparent 55%),
-          linear-gradient(180deg, #fffefa 0%, var(--paper) 100%);
-        color: var(--ink-dark);
-        border-top: 1px solid var(--line-light);
-        border-bottom: 1px solid var(--line-light);
-      }
-      .light .sec-head { color: var(--ink-dark); }
-      .light .sec-head em { color: var(--gold-ink); }
-      .light .lead { color: var(--ink-dark); }
-      .light .soft { color: var(--ink-dark-soft); }
-      .light .rule { background: linear-gradient(90deg, var(--gold-deep), transparent); }
-      .light .rule-center { background: linear-gradient(90deg, transparent, var(--gold-deep), transparent); }
-      .light.dor p.big { color: var(--ink-dark); }
-      .light.dor .close-line { color: var(--ink-dark); }
-      .light.dor .close-line strong { color: var(--gold-ink); }
-      .light .items li { border-top-color: var(--line-light); }
-      .light .items li:last-child { border-bottom-color: var(--line-light); }
-      .light .items .num { -webkit-text-stroke: 1.5px var(--gold-deep); }
-      .light .items h3 { color: var(--ink-dark); }
-      .light .items p { color: var(--ink-dark-soft); }
-      .light .who .col { background: var(--paper-card); border-color: var(--line-light); box-shadow: 0 18px 40px rgba(33,27,16,.07); }
-      .light .who .col.no { border-top-color: #a89c7d; }
-      .light .who h3 { color: var(--ink-dark); }
-      .light .who li { color: var(--ink-dark-soft); }
-      .light .mark.ok { color: var(--gold-ink); }
-      .light .mark.no { color: #8d8271; }
-      .light .price-box { box-shadow: 0 30px 70px rgba(33,27,16,.28); }
-      .light .faq { border-top-color: var(--line-light); }
-      .light .faq-item { border-bottom-color: var(--line-light); }
-      .light .faq-q { color: var(--ink-dark); }
-      .light .faq-q .chev { border-color: var(--gold-deep); color: var(--gold-ink); }
-      .light .faq-item.open .chev { background: rgba(201,162,74,.18); }
-      .light .faq-a p { color: var(--ink-dark-soft); }
-
-      /* dor */
-      .dor p.big { font-size: clamp(1.25rem, 2.6vw, 1.5rem); line-height: 1.55; color: var(--ink); }
-      .dor .close-line { font-size: 1.22rem; }
-      .dor .close-line strong { font-weight: 600; color: var(--gold-bright); }
-
-      /* dentro: lista numerada */
-      .items { list-style: none; margin: 44px 0 8px; padding: 0; counter-reset: item; }
-      .items li { display: grid; grid-template-columns: 84px 1fr; gap: 8px 20px; padding: 28px 0; border-top: 1px solid var(--line); align-items: baseline; }
-      .items li:last-child { border-bottom: 1px solid var(--line); }
-      .items .num { font-family: var(--display); font-size: 2.1rem; font-weight: 700; color: transparent; -webkit-text-stroke: 1px var(--gold); line-height: 1; }
-      .items h3 { font-size: 1.35rem; font-weight: 600; margin-bottom: 6px; }
-      .items p { margin: 0; color: var(--ink-soft); }
-
-      /* dispositivos: recortes flutuantes sobrepostos, sem moldura nem cenário */
-      .devices { position: relative; max-width: 1020px; margin: 66px auto 0; padding: 32px 24px 10px; }
-      .devices::before {
-        content: ""; position: absolute; inset: 0; pointer-events: none;
-        background:
-          radial-gradient(560px 300px at 50% 36%, rgba(0,201,104,.17), transparent 65%),
-          radial-gradient(760px 380px at 50% 92%, rgba(201,162,74,.10), transparent 70%);
-      }
-      .devices::after {
-        content: ""; position: absolute; left: 12%; right: 12%; bottom: 0; height: 46px; pointer-events: none;
-        background: radial-gradient(50% 100% at 50% 50%, rgba(0,0,0,.55), transparent 70%);
-        filter: blur(6px);
-      }
-      .devices .dev { position: relative; display: block; height: auto; }
-      .devices .dev-laptop { width: 80%; margin: 0 auto; z-index: 1; transform: rotate(-1.2deg); filter: drop-shadow(0 34px 44px rgba(0,0,0,.55)); }
-      .devices .dev-tablet { position: absolute; z-index: 2; width: 33.5%; right: 1.5%; bottom: 0; transform: rotate(2.6deg); filter: drop-shadow(-20px 30px 34px rgba(0,0,0,.6)); }
-      .devices .dev-phone { position: absolute; z-index: 3; width: 20.5%; left: 1.5%; bottom: -6px; transform: rotate(-3.4deg); filter: drop-shadow(20px 30px 34px rgba(0,0,0,.6)); }
-      .devices .kiwi-badge {
-        position: absolute; z-index: 4; top: 0; right: 6%;
-        display: inline-flex; align-items: center; gap: 9px;
-        padding: 10px 18px; border-radius: 999px;
-        background: rgba(10,26,18,.88); border: 1px solid rgba(0,201,104,.55);
-        color: #eafff3; font-family: var(--display); font-size: .72rem; font-weight: 600; letter-spacing: .22em;
-        transform: rotate(2deg); box-shadow: 0 16px 34px rgba(0,0,0,.45);
-      }
-      .devices .kiwi-badge .dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--kiwi-bright); box-shadow: 0 0 0 4px rgba(0,201,104,.22), 0 0 14px rgba(0,230,118,.8); }
-
-      /* a jornada */
-      .jornada {
-        background:
-          radial-gradient(760px 340px at 50% 0%, rgba(0,201,104,.08), transparent 60%),
-          radial-gradient(900px 420px at 50% 110%, rgba(201,162,74,.07), transparent 60%),
-          var(--stone-950);
-        border-top: 1px solid var(--line);
-        border-bottom: 1px solid var(--line);
-        text-align: center;
-      }
-      .jornada p { color: var(--ink-soft); font-size: 1.16rem; max-width: 40rem; margin: 18px auto 0; }
-      .btn-kiwi {
-        background: linear-gradient(180deg, var(--kiwi-bright) 0%, var(--kiwi) 60%, #00a653 100%);
-        border-color: #5ff0a8;
-        color: #04150b;
-        box-shadow: 0 10px 30px rgba(0,201,104,.25), inset 0 1px 0 rgba(255,255,255,.4);
-        margin-top: 36px;
-      }
-      .btn-kiwi:hover { box-shadow: 0 16px 38px rgba(0,201,104,.32), inset 0 1px 0 rgba(255,255,255,.4); }
-      .btn-kiwi:focus-visible { outline-color: var(--kiwi-bright); }
-      .jornada-btns { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 36px; }
-      .jornada-btns .btn-kiwi { margin-top: 0; }
-
-      /* modal das ferramentas da Jornada */
-      .modal { position: fixed; inset: 0; z-index: 60; display: none; align-items: center; justify-content: center; padding: 20px; background: rgba(5,4,3,.82); }
-      .modal.open { display: flex; }
-      .modal-box { display: flex; flex-direction: column; width: min(980px, 100%); height: min(90vh, 100%); background: var(--stone-900); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; box-shadow: 0 40px 90px rgba(0,0,0,.6); }
-      .modal-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--line); background: var(--stone-850); }
-      .modal-title { font-family: var(--display); font-size: .95rem; font-weight: 600; letter-spacing: .08em; color: var(--ink); }
-      .modal-close { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--gold-deep); background: none; color: var(--gold-bright); font-size: 1.15rem; line-height: 1; cursor: pointer; display: grid; place-items: center; }
-      .modal-close:hover { background: rgba(201,162,74,.14); }
-      .modal-close:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
-      .modal-frame { flex: 1; width: 100%; border: 0; background: #fff; }
-      @media (max-width: 860px) {
-        .modal { padding: 8px; }
-        .modal-box { width: 100%; height: calc(100dvh - 16px); }
-        .jornada-btns { flex-direction: column; }
-        .jornada-btns .btn-kiwi { width: 100%; }
-      }
-
-      /* triângulo da tríade */
-      .triad-figure { max-width: 600px; margin: 54px auto 0; }
-      .triad-figure svg { display: block; width: 100%; height: auto; }
-
-      /* tríade */
-      .triad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 48px; }
-      .triad article { background: var(--stone-850); border: 1px solid var(--line); border-top: 3px solid var(--gold); padding: 34px 28px 30px; }
-      .triad h3 { font-family: var(--display); font-size: 1.12rem; letter-spacing: .18em; color: var(--gold-bright); margin-bottom: 16px; }
-      .triad p { margin: 0; color: var(--ink-soft); font-size: 1.05rem; }
-
-      /* para quem */
-      .who { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 44px; }
-      .who .col { border: 1px solid var(--line); padding: 36px 32px; background: var(--stone-900); }
-      .who .col.yes { border-top: 3px solid var(--gold); }
-      .who .col.no { border-top: 3px solid #57503f; }
-      .who h3 { font-family: var(--display); font-size: 1rem; letter-spacing: .2em; margin-bottom: 24px; color: var(--ink); }
-      .who ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
-      .who li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; color: var(--ink-soft); font-size: 1.05rem; line-height: 1.55; }
-      .mark { font-family: var(--display); font-weight: 700; font-size: 1.05rem; line-height: 1.5; text-align: center; }
-      .mark.ok { color: var(--gold-bright); }
-      .mark.no { color: #8d8271; }
-
-      /* preço */
-      .price-box { text-align: center; max-width: 680px; margin: 0 auto; border: 1px solid var(--line); background: linear-gradient(180deg, var(--stone-850), var(--stone-900)); padding: 56px 40px 48px; }
-      .price-big { font-family: var(--display); font-size: clamp(2.6rem, 7vw, 4rem); font-weight: 700; color: var(--gold-bright); line-height: 1.1; margin: 10px 0 6px; }
-      .price-per { font-family: var(--display); letter-spacing: .18em; font-size: .95rem; color: var(--ink-soft); margin-bottom: 30px; }
-      .price-box p { color: var(--ink-soft); text-align: left; }
-      .price-box .btn { margin-top: 14px; width: 100%; }
-
-      /* bônus */
-      .bonus-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 44px; }
-      .bonus-grid article { background: var(--stone-950); border: 1px solid var(--line); border-top: 3px solid var(--kiwi); padding: 30px 26px 26px; }
-      .bonus-grid h3 { font-family: var(--display); font-size: .95rem; font-weight: 700; letter-spacing: .1em; line-height: 1.55; color: var(--ink); margin-bottom: 14px; }
-      .bonus-grid p { margin: 0; color: var(--ink-soft); font-size: 1.03rem; }
-      .bonus-close { margin-top: 42px; font-size: 1.18rem; color: var(--ink); max-width: 47rem; }
-      .bonus-close strong { font-weight: 600; color: var(--gold-bright); }
-
-      /* comparação de valor */
-      .compare { max-width: 880px; margin: 60px auto 0; }
-      .compare .cmp-price { text-align: center; font-size: 1.5rem; color: var(--gold-ink); margin-bottom: 30px; }
-      .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: stretch; }
-      .cmp { border-radius: 6px; overflow: hidden; text-align: left; display: flex; flex-direction: column; }
-      .cmp-night { background: #262019; box-shadow: 0 24px 50px rgba(33,27,16,.22); }
-      .cmp-media { position: relative; }
-      .cmp-media img { width: 100%; height: 250px; object-fit: cover; object-position: 50% 62%; filter: saturate(.5) brightness(.82); }
-      .cmp-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(20,16,10,.55) 100%); }
-      .cmp-tag { position: absolute; z-index: 2; top: 14px; left: 14px; font-family: var(--display); font-size: .66rem; font-weight: 700; letter-spacing: .24em; padding: 7px 12px; border-radius: 999px; background: rgba(12,10,7,.78); color: #d8cfb6; border: 1px solid rgba(216,207,182,.35); }
-      .cmp-tag.kiwi { color: #eafff3; border-color: rgba(0,201,104,.6); }
-      .cmp-tag.kiwi .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--kiwi-bright); margin-right: 7px; box-shadow: 0 0 10px rgba(0,230,118,.8); }
-      .cmp-body { padding: 26px 26px 28px; display: flex; flex-direction: column; flex: 1; }
-      .cmp-body p { margin: 0; font-size: 1.12rem; line-height: 1.6; }
-      .cmp-night .cmp-body p { color: #b7ad97; }
-      .cmp-year { background: linear-gradient(180deg, var(--stone-850), var(--stone-900)); border: 1px solid var(--gold-deep); box-shadow: 0 30px 60px rgba(33,27,16,.3); position: relative; }
-      .cmp-year .cmp-body { padding-top: 58px; }
-      .cmp-year .cmp-body p { color: var(--ink); }
-      .cmp-365 { font-family: var(--display); font-weight: 700; font-size: 4.6rem; line-height: 1; background: linear-gradient(180deg, var(--gold-bright), var(--gold) 60%, var(--gold-deep)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-      .cmp-days-label { font-family: var(--display); font-size: .78rem; font-weight: 600; letter-spacing: .3em; color: var(--gold-bright); margin: 10px 0 20px; }
-      .cmp-dots { margin-top: auto; padding-top: 24px; height: 92px; background-image: radial-gradient(circle, rgba(0,201,104,.55) 2.2px, transparent 3px), radial-gradient(circle, rgba(201,162,74,.4) 2.2px, transparent 3px); background-size: 17px 17px, 17px 17px; background-position: 0 0, 8px 8px; opacity: .85; }
-      .cmp-close { margin: 38px auto 0; max-width: 40rem; text-align: center; font-size: 1.28rem; line-height: 1.55; color: var(--ink-dark); }
-      .cmp-close strong { font-weight: 600; color: var(--gold-ink); }
-      @media (max-width: 860px) {
-        .bonus-grid, .compare-grid { grid-template-columns: 1fr; }
-        .cmp-media img { height: 210px; }
-      }
-
-      /* quem conduz */
-      .guides { display: grid; grid-template-columns: .92fr 1.08fr; gap: 52px; align-items: center; }
-      .guides figure { margin: 0; position: relative; }
-      .guides figure::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 1px solid var(--gold-deep); z-index: 0; }
-      .guides img { position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: 50% 22%; filter: contrast(1.03); }
-      .guides .names { font-size: 1.3rem; color: var(--ink); font-weight: 500; }
-
-      /* FAQ */
-      .faq { margin-top: 40px; border-top: 1px solid var(--line); }
-      .faq-item { border-bottom: 1px solid var(--line); }
-      .faq-q { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: none; border: 0; cursor: pointer; text-align: left; padding: 24px 4px; min-height: 56px; font-family: var(--serif); font-size: 1.18rem; font-weight: 500; color: var(--ink); }
-      .faq-q .chev { flex: none; width: 30px; height: 30px; border: 1px solid var(--gold-deep); border-radius: 50%; display: grid; place-items: center; color: var(--gold-bright); font-size: 1rem; line-height: 1; transition: transform .25s ease, background .25s ease; font-family: var(--display); }
-      .faq-item.open .chev { transform: rotate(45deg); background: rgba(201,162,74,.12); }
-      .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
-      .faq-a p { padding: 0 44px 26px 4px; margin: 0; color: var(--ink-soft); }
-
-      /* CTA final */
-      .final { text-align: center; }
-      .final .manifesto { font-size: clamp(1.8rem, 4.6vw, 3rem); line-height: 1.3; font-weight: 500; max-width: 22em; margin: 26px auto 0; }
-      .final .manifesto em { font-style: italic; color: var(--gold-bright); }
-      .final .start { margin-top: 30px; font-size: 1.22rem; color: var(--ink-soft); }
-      .final .price-line { font-size: 1.4rem; margin: 26px 0 24px; }
-
-      footer { border-top: 1px solid var(--line); padding: 44px 0 54px; text-align: center; }
-      footer .fname { font-family: var(--display); letter-spacing: .22em; font-size: .9rem; color: var(--ink); margin-bottom: 10px; }
-      footer p { color: var(--ink-mute); font-size: .98rem; margin: 0 auto; max-width: 620px; }
-
-      @media (max-width: 860px) {
-        section { padding: 68px 0; }
-        .hero-grid { grid-template-columns: 1fr; min-height: 0; }
-        .hero-art { order: -1; min-height: 340px; height: 46vh; }
-        .hero-art::after { background: linear-gradient(0deg, var(--stone-950) 2%, transparent 40%), linear-gradient(180deg, rgba(12,11,9,.3) 0%, transparent 30%); }
-        .hero-copy { padding: 44px 24px 64px; }
-        .triad, .who, .guides { grid-template-columns: 1fr; }
-        .guides { gap: 40px; }
-        .guides figure::before { inset: 10px -10px -10px 10px; }
-        .devices { margin-top: 48px; padding: 28px 10px 6px; }
-        .devices .dev-laptop { width: 88%; }
-        .devices .dev-tablet { width: 38%; right: 2.5%; }
-        .devices .dev-phone { width: 24%; left: 2.5%; bottom: -4px; }
-        .devices .kiwi-badge { font-size: .6rem; letter-spacing: .18em; padding: 8px 13px; right: 3%; }
-        .items li { grid-template-columns: 56px 1fr; }
-        .items .num { font-size: 1.6rem; }
-        .price-box { padding: 44px 24px 38px; }
-        .faq-a p { padding-right: 8px; }
-        .btn { width: 100%; }
-        .hero-copy .btn { width: 100%; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        html { scroll-behavior: auto; }
-        * { transition: none !important; }
-      }
-    </style>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
-<style id="tema-claro">
-.ps .ps-score,.ps .ps-score *:not(.ps-st):not(.ps-big){color:#57503f!important}
-.ps{background:#f3eee3!important;color:#221e16!important;border-top:1px solid #e5dcc4!important}
-.ps h2,.ps .ps-big,.ps .ps-logos,.ps cite b{color:#221e16!important}
-.ps p,.ps blockquote{color:#57503f!important}
-.ps .ps-k,.ps .ps-st{color:#8a6521!important}
-.ps blockquote{background:#fffefa!important;border-color:#e5dcc4!important;box-shadow:0 14px 30px -20px rgba(74,60,28,.3)}
-.ps cite,.ps .ps-note{color:#8b8271!important}
-.ps .ps-media img{border-color:#e5dcc4!important}
-
-/* Tema claro, igual ao das outras LPs do Instituto */
-:root{--stone-950:#faf7f2;--stone-900:#f3eee3;--stone-850:#fffefa;--stone-800:#f3eee3;--stone-700:#eae3d0;--line:#e5dcc4;--ink:#221e16;--ink-soft:#57503f;--ink-mute:#8b8271;--gold:#a97f2f;--gold-bright:#8a6521;--gold-deep:#a97f2f;--serif:"Source Serif 4",Georgia,serif;--display:"Playfair Display",Georgia,serif}
-body{font-weight:400;background:#faf7f2;color:#221e16}
-.display,.hero-tag,.price-line,.btn,.items .num,.triad h3,.who h3,.price-big,.price-per,.bonus-grid h3,.cmp-365,.cmp-days-label,footer .fname,.modal-title{letter-spacing:.04em}
-.hero-tag{letter-spacing:.3em;color:#8a6521;font-weight:600}
-.stone-bg{background:radial-gradient(1000px 480px at 90% -10%,rgba(201,162,74,.16),transparent 60%),#faf7f2}
-.grain::after{display:none}
-.hero{border-bottom:1px solid var(--line)}
-.hero-name{color:#221e16}.hero h1{font-weight:500}.hero h1 em{color:#8a6521}
-.hero-art::after{background:linear-gradient(90deg,#faf7f2 0%,transparent 20%)}
-.hero-art img{object-position:50% 18%;filter:grayscale(.1)}
-.btn{background:#a97f2f;color:#fffdf6;border:1px solid #a97f2f;border-radius:2px;font-weight:600;box-shadow:0 14px 28px -14px rgba(120,92,32,.55)}
-.btn:hover{background:#8a6521;border-color:#8a6521;filter:none}
-.btn-kiwi{background:#0aa75a;border-color:#0aa75a;color:#fff;box-shadow:0 14px 28px -14px rgba(0,120,60,.5)}
-.btn-kiwi:hover{background:#088a4a;border-color:#088a4a}
-.light{background:linear-gradient(180deg,#fffefa 0%,#f8f4ea 100%)}
-.alt{background:#f3eee3}
-.jornada{background:#f3eee3}
-.jornada p{color:#57503f}
-.devices::before{background:radial-gradient(560px 300px at 50% 36%,rgba(0,170,90,.10),transparent 65%),radial-gradient(760px 380px at 50% 92%,rgba(201,162,74,.12),transparent 70%)}
-.devices::after{background:radial-gradient(50% 100% at 50% 50%,rgba(60,48,20,.28),transparent 70%)}
-.devices .dev-laptop{filter:drop-shadow(0 28px 34px rgba(60,48,20,.30))}
-.devices .dev-tablet,.devices .dev-phone{filter:drop-shadow(0 24px 28px rgba(60,48,20,.30))}
-.triad article,.who .col,.price-box,.bonus-grid article,.cmp-year{background:#fffefa;border-color:#e5dcc4;box-shadow:0 18px 40px -22px rgba(74,60,28,.25)}
-.bonus-grid article{border-top-color:#0aa75a}
-.price-box{box-shadow:0 30px 60px -30px rgba(74,60,28,.35)}
-.cmp-year{border:1px solid #cdb27a}
-.bonus-close strong,.price-big,.price-line,.final .manifesto em{color:#8a6521}
-.final{background:#221e16;color:#f3eee3}
-.final.stone-bg{background:radial-gradient(900px 400px at 50% 0%,rgba(201,162,74,.18),transparent 60%),#221e16}
-.final .manifesto{color:#f3eee3}.final .manifesto em{color:#e6c56e}.final .start{color:#d8cfba}.final .price-line{color:#e6c56e}
-.final .btn{background:#c9a24a;border-color:#c9a24a;color:#1b160c}
-footer{background:#faf7f2}
-.modal-box{background:#fffefa}.modal-head{background:#f3eee3}
-.modal{background:rgba(34,30,22,.7)}
-.items .num{-webkit-text-stroke:1.2px #a97f2f}
-@media(max-width:860px){.hero-art::after{background:linear-gradient(0deg,#faf7f2 2%,transparent 40%)}.hero-copy{padding:36px 22px 56px}.hero-art{min-height:300px;height:40vh}}
-.hero{background:#faf7f2}
-.hero-grid{max-width:1120px;margin:0 auto;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;min-height:0;align-items:center;padding:56px 24px}
-.hero-copy{padding:0!important;max-width:none}
-.hero-name{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:14px 0 18px;white-space:nowrap}
-.hero h1{font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.15}
-.hero-sub{font-size:1.08rem;margin-top:20px}
-.hero-price{margin:26px 0 18px}
-.hero-art{min-height:0!important;height:auto!important;aspect-ratio:4/5;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(74,60,28,.45)}
-.hero-art::after{display:none!important}
-.hero-art img{object-position:50% 30%;filter:none}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr!important;gap:28px;padding:20px 20px 44px}.hero-art{order:-1;aspect-ratio:4/3;height:auto!important}.hero-copy{padding:0!important}.hero h1{font-size:clamp(2rem,9vw,2.6rem)}.hero-copy .btn{width:100%}}
-.hero{--ink:#ece5d3;--ink-soft:#c9c0ab;--gold-bright:#e6c56e;--gold:#c9a24a;background:radial-gradient(900px 520px at 85% 40%,rgba(201,162,74,.20),transparent 62%),radial-gradient(600px 400px at 10% 0%,rgba(0,201,104,.08),transparent 60%),#0f0d09;color:#ece5d3;border-bottom:1px solid #33291a}
-.hero .hero-name,.hero h1{color:#f3ecd9}.hero h1 em,.hero-name .n365{color:#e6c56e}.hero-tag{color:#c9a24a}.hero-sub{color:#c9c0ab}.hero-price{color:#e6c56e}
-.hero .btn{background:linear-gradient(180deg,#e6c56e,#c9a24a);border-color:#c9a24a;color:#1b160c;box-shadow:0 16px 34px -14px rgba(201,162,74,.6)}
-.hero .btn:hover{filter:brightness(1.08);background:linear-gradient(180deg,#e6c56e,#c9a24a)}
-.hero-art{aspect-ratio:auto!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;display:flex;align-items:center}
-.hero-art .hv{position:relative;width:100%;padding:0 0 14px}
-.hero-art .hv .dev{position:relative;display:block;height:auto}
-.hero-art .hv .dev-laptop{width:88%;margin:0 auto;transform:rotate(-1.2deg);filter:drop-shadow(0 34px 44px rgba(0,0,0,.65))}
-.hero-art .hv .dev-tablet{position:absolute;width:36%;right:-2%;bottom:0;transform:rotate(2.6deg);filter:drop-shadow(-20px 30px 34px rgba(0,0,0,.65))}
-.hero-art .hv .dev-phone{position:absolute;width:22%;left:-2%;bottom:-6px;transform:rotate(-3.4deg);filter:drop-shadow(20px 30px 34px rgba(0,0,0,.65))}
-.hero-grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr)}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr!important}.hero-art{order:2;padding:0 6px}.hero-copy{order:1}.hero-art .hv{padding-bottom:20px}}
-.vit{background:#0f0d09;color:#ece5d3;padding:8px 0 56px;border-bottom:1px solid #33291a;text-align:center}
-.vit-w{max-width:760px;margin:0 auto;padding:36px 24px 6px}
-.vit-k{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:#c9a24a;font-weight:600;margin:0 0 12px}
-.vit h2{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2;color:#f3ecd9;margin:0 0 10px}
-.vit-s{color:#c9c0ab;margin:0 0 6px}
-.vit-row{display:flex;gap:16px;max-width:1100px;margin:0 auto;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:18px 24px 14px;scrollbar-width:none}
-.vit-row::-webkit-scrollbar{display:none}
-.vit-row figure{flex:0 0 calc((100% - 48px - 3*16px)/4);min-width:0;margin:0;scroll-snap-align:center;text-align:left}
-.vit-row img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;border-radius:8px;border:1px solid #4a3b1c;box-shadow:0 24px 40px -18px rgba(0,0,0,.8),0 0 0 1px rgba(201,162,74,.12)}
-.vit-row figcaption{padding:10px 2px 0}.vit-row b{display:block;font-weight:600;font-size:.95rem;color:#f3ecd9}.vit-row span{font-size:.8rem;color:#a39a82}
-.vit-hint{font-size:.8rem;opacity:.6;margin:4px 0 0;letter-spacing:.08em}
-@media(max-width:700px){.vit-row{gap:10px;padding:18px 16px 14px}.vit-row figure{flex:0 0 calc((100% - 32px - 3*10px)/4)}.vit-row b{font-size:.62rem;line-height:1.25}.vit-row span{display:none}.vit-row img{border-radius:5px}}
-</style>
+    <meta name="description" content="Área de membros do Instituto Nei Silva. Um ano perto da gente para estudar no seu tempo, começando pela Jornada de 90 dias, com uma tarefa por dia. R$ 49,90 por mês." />
   <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -456,17 +29,217 @@ document.addEventListener('click', function(e){
 src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&family=Overpass:wght@400;600;700;800&display=swap" />
+<style>
+:root{--azul:#0012b8;--verde:#00cc99;--bege:#dfd0b9;--lilas:#8c99f2;--petroleo:#4c6971;--tinta:#10131f;--titulo:"EB Garamond",Georgia,serif;--texto:Overpass,Arial,sans-serif;--bottom-padding:0px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tinta);font:17px/1.6 var(--texto);overflow-x:clip;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0}p{margin:0 0 18px}
+:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.narrow{width:min(820px,100% - 40px);margin-inline:auto}
+section{padding:clamp(60px,8vw,108px) 0}
+.rule{display:none}
+h1,.sec-head,.manifesto,.ps h2{font-family:var(--titulo);font-weight:500;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.sec-head{font-size:clamp(33px,4.3vw,52px);margin-bottom:22px}
+.lead{font-size:clamp(19px,1.8vw,21px);line-height:1.55}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 28px 11px;border:0;border-radius:8px;background:var(--verde);color:var(--tinta);font:700 18px/1.2 var(--texto);text-decoration:none;text-align:center;cursor:pointer;transition:background .15s}
+.btn:hover{background:#2be0b2}
+
+/* faixa da marca */
+.marca{background:var(--azul);border-bottom:1px solid #ffffff30}
+.marca .wrap{display:flex;align-items:center;min-height:72px}
+.marca img{width:172px;height:auto;filter:invert(1)}
+
+/* placa de rua */
+.placa,.hero-name{position:relative;border-radius:10px;background:linear-gradient(170deg,#1226d6,#0012b8 60%,#000e96);color:#fff;box-shadow:inset 0 0 0 5px #0012b8,inset 0 0 0 7px #fff,8px 12px 18px #10131f45}
+.placa::before,.placa::after,.hero-name::before,.hero-name::after{content:"";position:absolute;top:50%;width:9px;height:9px;margin-top:-4px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#8d94a3)}
+.placa::before,.hero-name::before{left:19px}.placa::after,.hero-name::after{right:19px}
+
+/* topo */
+.hero{background:var(--azul);color:#fff;padding:0;overflow:hidden}
+.hero-grid{width:min(1200px,100% - 40px);margin-inline:auto;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:center;padding:clamp(40px,5vw,76px) 0 clamp(52px,6vw,90px)}
+.hero-tag{display:block;font-weight:700;font-size:15px;letter-spacing:.04em;color:var(--verde);margin-bottom:18px}
+.hero-name{display:inline-block;padding:16px 48px 11px;margin:0 0 28px;font-weight:800;font-size:clamp(22px,2.4vw,30px);line-height:1.2;letter-spacing:.03em;transform:rotate(-1.4deg);box-shadow:inset 0 0 0 5px #0012b8,inset 0 0 0 7px #fff,8px 12px 22px #00052e}
+.hero h1{font-size:clamp(42px,5.4vw,68px);line-height:1.04}
+.hero h1 em{display:block;font-style:normal;color:var(--verde)}
+.hero-sub{font-size:clamp(18px,1.6vw,20px);margin:22px 0 0;max-width:34rem}
+.hero-price{margin:26px 0 16px;font-weight:800;font-size:24px}
+.hv{position:relative;padding:0 0 14px}
+.hv .dev{display:block;height:auto}
+.hv .dev-laptop{width:88%;margin:0 auto;filter:drop-shadow(0 30px 40px #00063fcc)}
+.hv .dev-tablet{position:absolute;width:34%;right:-1%;bottom:0;transform:rotate(2.4deg);filter:drop-shadow(-14px 24px 28px #00063fcc)}
+.hv .dev-phone{position:absolute;width:21%;left:-1%;bottom:-6px;transform:rotate(-3deg);filter:drop-shadow(14px 24px 28px #00063fcc)}
+
+/* vitrine de capas */
+.vit{background:var(--bege);padding-bottom:40px;text-align:center}
+.vit-w{width:min(820px,100% - 40px);margin-inline:auto}
+.vit-k{font-weight:700;font-size:15px;color:var(--azul);margin:0 0 10px}
+.vit h2{font:500 clamp(31px,4vw,48px)/1.08 var(--titulo);letter-spacing:-.015em;text-wrap:balance;margin-bottom:14px}
+.vit-row{display:flex;gap:18px;width:min(1200px,100%);margin:22px auto 0;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:10px 20px 16px;scrollbar-width:none}
+.vit-row::-webkit-scrollbar{display:none}
+.vit-row figure{flex:0 0 calc((100% - 3*18px)/4);min-width:0;margin:0;scroll-snap-align:center;text-align:left}
+.vit-row img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;box-shadow:8px 12px 18px #10131f45}
+.vit-row figcaption{padding-top:14px;line-height:1.3}
+.vit-row b{display:block;font-size:17px;font-weight:800}
+.vit-row span{font-size:14px}
+.vit-hint{font-size:14px;margin:6px 0 0}
+
+.dor .big{font-size:clamp(20px,2.2vw,25px);line-height:1.55}
+.dor .close-line{font-size:clamp(19px,1.9vw,22px);border-left:6px solid var(--azul);padding-left:22px;margin:30px 0 0}
+.dor .close-line strong{display:block;color:var(--azul);font-weight:800;margin-top:6px}
+
+.oque{background:#f1f2f6}
+.devices{position:relative;margin:56px auto 0;padding:34px 0 8px}
+.devices .dev{display:block;height:auto}
+.devices .dev-laptop{width:78%;margin:0 auto;filter:drop-shadow(0 26px 30px #10131f45)}
+.devices .dev-tablet{position:absolute;width:32%;right:1%;bottom:0;transform:rotate(2.4deg);filter:drop-shadow(-12px 20px 24px #10131f50)}
+.devices .dev-phone{position:absolute;width:20%;left:1%;bottom:-6px;transform:rotate(-3deg);filter:drop-shadow(12px 20px 24px #10131f50)}
+.kiwi-badge{position:absolute;top:0;right:4%;z-index:2;display:inline-flex;align-items:center;gap:9px;padding:11px 18px 8px;border-radius:8px;background:var(--tinta);color:#fff;font-weight:700;font-size:13px}
+.kiwi-badge .dot,.cmp-tag .dot{width:9px;height:9px;border-radius:50%;background:var(--verde);display:inline-block}
+
+/* jornada: 84 dias em 12 semanas */
+.jornada{background:var(--azul);color:#fff;text-align:center}
+.jornada p{font-size:clamp(18px,1.7vw,20px);max-width:44rem;margin-inline:auto}
+.dias{display:grid;grid-auto-flow:column;grid-template-rows:repeat(6,auto);grid-template-columns:repeat(15,1fr);gap:clamp(4px,.8vw,8px);max-width:460px;margin:34px auto 0}
+.dias i{aspect-ratio:1;border-radius:3px;background:var(--verde)}
+.jornada-btns{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:38px}
+.jornada-btns .btn{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff;font-size:16px}
+.jornada-btns .btn:hover{background:#fff;color:var(--azul)}
+
+/* o que tem dentro: placas no poste */
+.dentro{background:var(--bege)}
+.dentro .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);column-gap:clamp(28px,5vw,80px);grid-template-rows:auto auto auto 1fr}
+.dentro .wrap>*{grid-column:1}
+.items{list-style:none;padding:0 0 30px 34px;margin:0;position:relative;display:grid;gap:24px;align-content:start}
+.dentro .wrap>.items{grid-column:2;grid-row:1/-1}
+.items::before{content:"";position:absolute;left:66px;top:-34px;bottom:calc(-1*clamp(60px,8vw,108px));width:16px;border-radius:8px 8px 0 0;background:linear-gradient(90deg,#5d6472,#a9b0bd 40%,#434956)}
+.items li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:24px 46px 20px}
+.items li:nth-child(odd){transform:rotate(-.9deg)}.items li:nth-child(even){transform:translateX(16px) rotate(.7deg)}
+.items .num{font:500 48px/1 var(--titulo)}
+.items h3{font-size:clamp(21px,2.4vw,29px);line-height:1.15;font-weight:800}
+.items p{margin:4px 0 0;font-size:16px;line-height:1.4}
+
+.bonus-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:40px}
+.bonus-grid article{border-top:4px solid var(--azul);padding-top:22px}
+.bonus-grid h3{font-size:19px;line-height:1.3;font-weight:800;color:var(--azul);margin-bottom:12px}
+.bonus-close{margin-top:40px;font-size:20px;max-width:52rem}
+.bonus-close strong{display:block;font:500 clamp(28px,3vw,38px)/1.15 var(--titulo);color:var(--azul);margin-top:14px}
+
+.triade{background:var(--petroleo);color:#fff}
+.triad-figure{max-width:560px;margin:34px auto 0;background:#fff;border-radius:12px;padding:26px 18px}
+.triad-figure svg{display:block;width:100%;height:auto}
+.triad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:44px}
+.triad article{padding:30px 40px 24px}
+.triad h3{font-size:23px;font-weight:800;margin-bottom:10px}
+.triad p{margin:0;font-size:16px;line-height:1.45}
+
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:36px}
+.who .col{border-radius:12px;padding:clamp(26px,3vw,40px);background:#f1f2f6}
+.who .col.yes{background:var(--azul);color:#fff}
+.who h3{font:500 34px/1.1 var(--titulo);text-wrap:balance;margin-bottom:22px}
+.who h3::first-letter{text-transform:uppercase}
+.who ul{list-style:none;margin:0;padding:0}
+.who li{display:grid;grid-template-columns:30px 1fr;gap:8px;padding:15px 0 12px;border-bottom:1px solid #10131f26;line-height:1.45}
+.who .yes li{border-color:#ffffff45}
+.mark{font-weight:800}.mark.ok{color:var(--verde)}.mark.no{color:var(--petroleo)}
+
+.preco-sec{background:var(--azul);color:#fff}
+.price-box{max-width:620px;margin-inline:auto;background:#fff;color:var(--tinta);border-radius:12px;padding:clamp(28px,4vw,48px);text-align:center}
+.price-big{font:500 clamp(68px,9vw,104px)/.9 var(--titulo);letter-spacing:-.03em}
+.price-per{font-weight:700;margin:10px 0 24px}
+.price-box p{text-align:left}
+.price-box .btn{width:100%;margin-top:8px}
+.compare{max-width:900px;margin:56px auto 0}
+.cmp-price{text-align:center;font-weight:800;font-size:24px;margin-bottom:24px}
+.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cmp{border-radius:12px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.cmp-night{background:var(--tinta);color:#fff}
+.cmp-year{background:var(--bege);color:var(--tinta)}
+.cmp-media{position:relative}
+.cmp-night img{width:100%;height:250px;object-fit:cover;object-position:50% 62%;filter:grayscale(1)}
+.cmp-tag{position:absolute;z-index:2;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 12px 5px;border-radius:6px;background:var(--tinta);color:#fff;font-weight:700;font-size:12px}
+.cmp-body{padding:26px;display:flex;flex-direction:column;flex:1}
+.cmp-body p{margin:0;font-size:19px;line-height:1.5}
+.cmp-year .cmp-body{padding-top:62px}
+.cmp-365{font:500 112px/.85 var(--titulo);color:var(--azul)}
+.cmp-days-label{font-weight:800;margin:8px 0 18px}
+.cmp-dots{margin-top:auto;padding-top:26px;height:86px;background:radial-gradient(circle,var(--azul) 3px,transparent 3.6px) 0 100%/18px 18px;opacity:.55}
+.cmp-close{margin:36px auto 0;max-width:42rem;text-align:center;font:500 clamp(26px,3vw,36px)/1.2 var(--titulo)}
+.cmp-close strong{color:var(--verde);font-weight:500}
+
+.conduz{background:var(--bege);padding-bottom:0}
+.guides{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.guides figure{margin:0;align-self:end}
+.guides img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 22%;border-radius:12px 12px 0 0}
+.guides>div{padding-bottom:clamp(40px,6vw,80px)}
+.guides .names{font-size:21px;font-weight:800;line-height:1.4}
+
+.faq{border-top:1px solid #10131f30}
+.faq-item{border-bottom:1px solid #10131f30}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:none;border:0;cursor:pointer;text-align:left;padding:20px 0 16px;font:700 19px/1.3 var(--texto);color:var(--tinta)}
+.faq-q .chev{font-size:28px;line-height:1;font-weight:400;color:var(--azul);transition:transform .25s}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s}
+.faq-a p{margin:0;padding:0 0 22px}
+
+.ps{background:#f1f2f6;padding:clamp(52px,7vw,88px) 0}
+.ps .ps-w{width:min(820px,100% - 40px);margin-inline:auto;text-align:center}
+.ps h2{font-size:clamp(33px,4.3vw,52px);margin-bottom:18px}
+.ps .ps-k{font-weight:700;font-size:15px;color:var(--azul);margin-bottom:10px}
+.ps p{margin-inline:auto}
+
+.final{background:var(--azul);color:#fff;text-align:center}
+.final .manifesto{font-size:clamp(34px,5vw,58px);margin:0 auto}
+.final .manifesto em{display:block;font-style:normal;color:var(--verde)}
+.final .start{margin-top:26px;font-size:20px}
+.final .price-line{font-weight:800;font-size:24px;margin:18px 0 20px}
+
+footer{background:var(--tinta);color:#fff;padding:52px 0 60px;text-align:center;font-size:16px}
+.fname{font-weight:800;margin-bottom:10px}
+footer p{max-width:620px;margin:0 auto}
+
+.modal{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:20px;background:#10131fcc}
+.modal.open{display:flex}
+.modal-box{display:flex;flex-direction:column;width:min(980px,100%);height:min(90vh,100%);background:#fff;border-radius:10px;overflow:hidden}
+.modal-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px;background:var(--azul);color:#fff}
+.modal-title{font-weight:700}
+.modal-close{flex:none;width:44px;height:44px;border-radius:8px;border:1.5px solid #ffffff80;background:none;color:#fff;font-size:18px;cursor:pointer}
+.modal-frame{flex:1;width:100%;border:0;background:#fff}
+
+@media(max-width:860px){
+ .hero-grid,.triad,.who,.guides,.bonus-grid,.compare-grid{grid-template-columns:minmax(0,1fr)}
+ .hero-grid{gap:34px;padding:34px 0 48px}
+ .hv{padding:0 4px 16px}
+ .dentro .wrap{display:block}
+ .items{padding:20px 0 20px 6px;margin-bottom:26px}.items::before{left:34px;top:0;bottom:-30px}
+ .items li{grid-template-columns:30px 1fr;padding:22px 34px 18px}.items li::before{left:14px}.items li::after{right:14px}.items li:nth-child(even){transform:translateX(8px) rotate(.7deg)}
+ .items .num{font-size:36px}
+ .btn{width:100%}
+ .vit-row{gap:12px;padding-inline:20px}.vit-row figure{flex:0 0 58%}
+ .devices .dev-laptop{width:88%}.devices .dev-tablet{width:36%}.devices .dev-phone{width:23%}
+ .kiwi-badge{right:0}
+ .guides{gap:28px}.guides figure{order:2}.guides>div{padding:0}
+ .modal{padding:8px}.modal-box{height:calc(100dvh - 16px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
   <body>
 
     <!-- 1. HERO -->
-    <header class="hero stone-bg grain">
+    <div class="marca"><div class="wrap"><img src="https://www.institutoneisilva.com.br/site-novo/logo.webp" alt="Instituto Nei Silva" width="828" height="202"></div></div>
+    <header class="hero">
       <div class="hero-grid">
         <div class="hero-copy">
           <span class="hero-tag">INSTITUTO NEI SILVA</span>
           <div class="hero-name display">RUPTURA <span class="n365">365</span></div>
-          <h1>A sua vida não muda num dia. <em>Muda em 365.</em></h1>
-          <p class="hero-sub">Área de membros do Instituto Nei Silva. Você entra hoje, recebe o acesso na hora e começa a trabalhar a sua família, o seu relacionamento e a sua autonomia, um dia de cada vez.</p>
+          <h1>90 dias, uma tarefa por dia. <em>Para ver a vida de outro jeito.</em></h1>
+          <p class="hero-sub">Área de membros do Instituto Nei Silva. Você entra hoje, recebe o acesso na hora e começa a Jornada de 90 dias para mudar hábitos e comportamento. E a área de membros segue com você o ano inteiro, para estudar no seu tempo.</p>
           <div class="hero-price price-line">R$ 49,90 por mês.</div>
           <div><a class="btn" href="https://pay.kiwify.com.br/Z9JJOH0" target="_blank" rel="noopener">QUERO ENTRAR AGORA</a></div>
         </div>
@@ -490,12 +263,12 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
       </section>
 
       <!-- 3. O QUE É E COMO FUNCIONA -->
-      <section class="alt">
+      <section class="oque">
         <div class="narrow">
           <hr class="rule" />
           <h2 class="sec-head">O que é e como funciona</h2>
-          <p class="lead">A Ruptura 365 não é uma sala de espera. É um ano de trabalho, no seu ritmo, dentro da área de membros do Instituto.</p>
-          <p class="soft">O caminho de entrada é a Jornada em Autoria: uma missão por dia, com uma ferramenta prática (APAR) e a sua nota emocional do dia. Você já entra com a introdução e as 6 primeiras semanas no ar, um dia liberado por vez. As semanas seguintes entram na sequência, até completar o programa.</p>
+          <p class="lead">A Ruptura 365 não é uma sala de espera. É o seu jeito de ficar perto da gente: um ano com a área de membros aberta, para estudar no seu tempo.</p>
+          <p class="soft">O caminho de entrada é a Jornada em Autoria, um ciclo de 90 dias: uma tarefa por dia, com uma ferramenta prática (APAR) e a sua nota emocional do dia. O conteúdo abre semana a semana, na ordem certa.</p>
         </div>
         <figure class="devices wrap">
           <span class="kiwi-badge"><span class="dot"></span>ÁREA DE MEMBROS NA KIWIFY</span>
@@ -509,44 +282,45 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
       <section class="jornada">
         <div class="narrow">
           <hr class="rule rule-center" />
-          <h2 class="sec-head">A Jornada: 84 dias, uma missão por dia</h2>
-          <p>É o caminho que leva você do ponto onde está hoje até construir uma Vida Disruptiva. São 84 dias, 12 semanas, uma missão por dia: você abre a área, faz a missão do dia com a ferramenta APAR, registra a sua nota emocional e segue. Sem maratona e sem conteúdo jogado: um dia liberado por vez, na ordem certa.</p>
+          <h2 class="sec-head">Jornada 90 dias: um ciclo, uma tarefa por dia</h2>
+          <p>É o caminho que leva você do ponto onde está hoje até construir uma Vida Disruptiva. É um ciclo de 90 dias, com uma tarefa por dia, para mudar hábitos, mudar comportamento e ver a vida de maneira diferente: você abre a área, faz a tarefa do dia com a ferramenta APAR, registra a sua nota emocional e segue. Sem maratona e sem conteúdo jogado: liberado semana a semana, na ordem certa.</p>
+          <div class="dias" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <div class="jornada-btns">
-            <button class="btn btn-kiwi tool-open" type="button" data-title="Semana 3 da Jornada em Autoria: Ressignificação" data-src="https://patriciacoelhoterapeuta-lang.github.io/paginas-html/Semana3-dia03-ressignificacao.HTML">VEJA A FERRAMENTA: RESSIGNIFICAÇÃO</button>
-            <button class="btn btn-kiwi tool-open" type="button" data-title="Semana 2 da Jornada em Autoria: Matriz da Mudança" data-src="https://patriciacoelhoterapeuta-lang.github.io/paginas-html/semana2-dia01-matriz-mudanca.html">VEJA A FERRAMENTA: MATRIZ DA MUDANÇA</button>
+            <button class="btn tool-open" type="button" data-title="Semana 3 da Jornada em Autoria: Ressignificação" data-src="https://patriciacoelhoterapeuta-lang.github.io/paginas-html/Semana3-dia03-ressignificacao.HTML">VEJA A FERRAMENTA: RESSIGNIFICAÇÃO</button>
+            <button class="btn tool-open" type="button" data-title="Semana 2 da Jornada em Autoria: Matriz da Mudança" data-src="https://patriciacoelhoterapeuta-lang.github.io/paginas-html/semana2-dia01-matriz-mudanca.html">VEJA A FERRAMENTA: MATRIZ DA MUDANÇA</button>
           </div>
         </div>
       </section>
 
       <!-- 5. O QUE TEM DENTRO -->
-      <section class="light">
+      <section class="dentro">
         <div class="wrap">
           <hr class="rule" />
           <h2 class="sec-head">O que tem dentro</h2>
           <p class="lead">Assinando, você libera:</p>
           <ol class="items">
-            <li>
+            <li class="placa">
               <span class="num">1</span>
               <div>
                 <h3>Jornada em Autoria</h3>
-                <p>O programa dia a dia que guia o seu ano dentro da área.</p>
+                <p>O ciclo de 90 dias, com uma tarefa por dia, por onde você começa.</p>
               </div>
             </li>
-            <li>
+            <li class="placa">
               <span class="num">2</span>
               <div>
                 <h3>Produtividade e Hábitos</h3>
                 <p>22 aulas para organizar a rotina e a autonomia.</p>
               </div>
             </li>
-            <li>
+            <li class="placa">
               <span class="num">3</span>
               <div>
                 <h3>Inteligência Emocional</h3>
                 <p>Palestras gravadas e e-books do Instituto.</p>
               </div>
             </li>
-            <li>
+            <li class="placa">
               <span class="num">4</span>
               <div>
                 <h3>Insight Book</h3>
@@ -563,7 +337,7 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
         <div class="wrap">
           <hr class="rule" />
           <h2 class="sec-head">E você ainda leva de bônus</h2>
-          <p class="lead">Assinou a Ruptura 365, a Jornada em Autoria libera um dia por vez, na ordem certa. Os bônus liberam inteiros, para você estudar no seu ritmo desde o primeiro dia:</p>
+          <p class="lead">Assinou a Ruptura 365, a Jornada em Autoria abre semana a semana, na ordem certa. Os bônus liberam inteiros, para você estudar no seu ritmo desde o primeiro dia:</p>
           <div class="bonus-grid">
             <article>
               <h3>PRODUTIVIDADE E HÁBITOS (22 aulas)</h3>
@@ -583,7 +357,7 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
       </section>
 
       <!-- 6. A TRÍADE -->
-      <section class="alt">
+      <section class="triade">
         <div class="wrap">
           <hr class="rule" />
           <h2 class="sec-head">A tríade</h2>
@@ -592,40 +366,40 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
             <svg viewBox="0 0 640 540" role="img" aria-label="Triângulo da tríade: Família no topo, Relacionamento e Autonomia na base, os três vértices ligados entre si">
               <defs>
                 <linearGradient id="tgold" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#e6c56e" />
-                  <stop offset=".55" stop-color="#c9a24a" />
-                  <stop offset="1" stop-color="#9a7a2e" />
+                  <stop offset="0" stop-color="#0012b8" />
+                  <stop offset=".55" stop-color="#0012b8" />
+                  <stop offset="1" stop-color="#000e96" />
                 </linearGradient>
                 <radialGradient id="tglow" cx=".5" cy=".5" r=".5">
-                  <stop offset="0" stop-color="#c9a24a" stop-opacity=".16" />
-                  <stop offset="1" stop-color="#c9a24a" stop-opacity="0" />
+                  <stop offset="0" stop-color="#0012b8" stop-opacity=".16" />
+                  <stop offset="1" stop-color="#0012b8" stop-opacity="0" />
                 </radialGradient>
               </defs>
               <ellipse cx="320" cy="300" rx="290" ry="250" fill="url(#tglow)" />
               <!-- raios do centro aos vértices -->
-              <g stroke="#9a7a2e" stroke-width="1" opacity=".45">
+              <g stroke="#4c6971" stroke-width="1" opacity=".45">
                 <line x1="320" y1="322" x2="320" y2="96" />
                 <line x1="320" y1="322" x2="126" y2="434" />
                 <line x1="320" y1="322" x2="514" y2="434" />
               </g>
               <!-- triângulo interno -->
-              <polygon points="320,118 143,424 497,424" fill="none" stroke="#9a7a2e" stroke-width="1" opacity=".55" />
+              <polygon points="320,118 143,424 497,424" fill="none" stroke="#4c6971" stroke-width="1" opacity=".55" />
               <!-- triângulo principal -->
-              <polygon points="320,80 110,450 530,450" fill="rgba(201,162,74,.04)" stroke="url(#tgold)" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="320,80 110,450 530,450" fill="rgba(0,18,184,.05)" stroke="url(#tgold)" stroke-width="2.5" stroke-linejoin="round" />
               <!-- centro -->
-              <circle cx="320" cy="322" r="30" fill="#12100d" stroke="#9a7a2e" stroke-width="1.5" />
-              <rect x="311" y="313" width="18" height="18" transform="rotate(45 320 322)" fill="#c9a24a" />
+              <circle cx="320" cy="322" r="30" fill="#ffffff" stroke="#4c6971" stroke-width="1.5" />
+              <rect x="311" y="313" width="18" height="18" transform="rotate(45 320 322)" fill="#0012b8" />
               <!-- vértices -->
               <g>
-                <circle cx="320" cy="80" r="27" fill="#171410" stroke="url(#tgold)" stroke-width="2" />
-                <text x="320" y="88" text-anchor="middle" font-family="Cinzel, serif" font-weight="700" font-size="19" fill="#e6c56e">I</text>
-                <circle cx="110" cy="450" r="27" fill="#171410" stroke="url(#tgold)" stroke-width="2" />
-                <text x="110" y="458" text-anchor="middle" font-family="Cinzel, serif" font-weight="700" font-size="19" fill="#e6c56e">II</text>
-                <circle cx="530" cy="450" r="27" fill="#171410" stroke="url(#tgold)" stroke-width="2" />
-                <text x="530" y="458" text-anchor="middle" font-family="Cinzel, serif" font-weight="700" font-size="19" fill="#e6c56e">III</text>
+                <circle cx="320" cy="80" r="27" fill="#0012b8" stroke="url(#tgold)" stroke-width="2" />
+                <text x="320" y="88" text-anchor="middle" font-family="Overpass, Arial, sans-serif" font-weight="700" font-size="19" fill="#ffffff">I</text>
+                <circle cx="110" cy="450" r="27" fill="#0012b8" stroke="url(#tgold)" stroke-width="2" />
+                <text x="110" y="458" text-anchor="middle" font-family="Overpass, Arial, sans-serif" font-weight="700" font-size="19" fill="#ffffff">II</text>
+                <circle cx="530" cy="450" r="27" fill="#0012b8" stroke="url(#tgold)" stroke-width="2" />
+                <text x="530" y="458" text-anchor="middle" font-family="Overpass, Arial, sans-serif" font-weight="700" font-size="19" fill="#ffffff">III</text>
               </g>
               <!-- rótulos -->
-              <g font-family="Cinzel, serif" font-weight="600" fill="#e6c56e">
+              <g font-family="Overpass, Arial, sans-serif" font-weight="800" fill="#10131f">
                 <text x="320" y="34" text-anchor="middle" font-size="19" letter-spacing="6">FAMÍLIA</text>
                 <text x="110" y="512" text-anchor="middle" font-size="17" letter-spacing="4">RELACIONAMENTO</text>
                 <text x="530" y="512" text-anchor="middle" font-size="17" letter-spacing="4">AUTONOMIA</text>
@@ -633,15 +407,15 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
             </svg>
           </figure>
           <div class="triad">
-            <article>
+            <article class="placa">
               <h3>FAMÍLIA</h3>
               <p>O peso que veio antes, as histórias e o piloto automático que você aprendeu para pertencer.</p>
             </article>
-            <article>
+            <article class="placa">
               <h3>RELACIONAMENTO</h3>
               <p>Onde o padrão se repete com quem está ao seu lado hoje. Cada um traz a história da própria família para dentro da relação.</p>
             </article>
-            <article>
+            <article class="placa">
               <h3>AUTONOMIA</h3>
               <p>A vida que anda quando os dois primeiros destravam. Decidir, ganhar e comemorar sem o sentimento de culpa.</p>
             </article>
@@ -660,7 +434,7 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
               <ul>
                 <li><span class="mark ok">✓</span><span>Você não pode pagar a avaliação ou a terapia agora, mas quer começar.</span></li>
                 <li><span class="mark ok">✓</span><span>Você quer conhecer o trabalho do Instituto por dentro, fazendo, não só assistindo de fora.</span></li>
-                <li><span class="mark ok">✓</span><span>Você topa dedicar um pouco por dia, durante o ano.</span></li>
+                <li><span class="mark ok">✓</span><span>Você topa dedicar um pouco por dia durante os 90 dias da Jornada.</span></li>
                 <li><span class="mark ok">✓</span><span>Você se reconhece na ovelha negra da família e quer pertencer sem se trair.</span></li>
               </ul>
             </div>
@@ -677,7 +451,7 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
       </section>
 
       <!-- 8. PREÇO E REGRAS -->
-      <section class="light">
+      <section class="preco-sec">
         <div class="wrap">
           <hr class="rule rule-center" />
           <h2 class="sec-head" style="text-align:center">Preço e regras</h2>
@@ -707,8 +481,8 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
                 </div>
                 <div class="cmp-body">
                   <div class="cmp-365">365</div>
-                  <div class="cmp-days-label">DIAS DE CAMINHO</div>
-                  <p>Mas compra um ano inteiro de caminho: uma missão por dia, as ferramentas do Instituto e a tríade trabalhada um dia de cada vez.</p>
+                  <div class="cmp-days-label">DIAS PERTO DA GENTE</div>
+                  <p>Aqui ele paga um mês dentro da área de membros. Ficando o ano, são 365 dias para estudar no seu tempo, começando pela Jornada de 90 dias.</p>
                   <div class="cmp-dots" aria-hidden="true"></div>
                 </div>
               </div>
@@ -719,7 +493,7 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
       </section>
 
       <!-- 9. QUEM CONDUZ -->
-      <section>
+      <section class="conduz">
         <div class="wrap">
           <div class="guides">
             <figure>
@@ -752,7 +526,7 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
             </div>
             <div class="faq-item">
               <button class="faq-q" aria-expanded="false">A Jornada já está completa?<span class="chev">+</span></button>
-              <div class="faq-a"><p>O programa é dia a dia. Você entra com a introdução e as 6 primeiras semanas no ar, liberadas um dia por vez, e as próximas semanas entram na sequência.</p></div>
+              <div class="faq-a"><p>Sim. O conteúdo já está publicado e abre semana a semana a partir da sua entrada, para você fazer na ordem certa.</p></div>
             </div>
             <div class="faq-item">
               <button class="faq-q" aria-expanded="false">Posso cancelar?<span class="chev">+</span></button>
@@ -767,36 +541,6 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
       </section>
 
 <!-- PROVA SOCIAL PADRAO: Google, autoridade, midia -->
-<style>
-.ps{background:#171410;color:#ece5d3;padding:80px 0;border-top:1px solid #33291a;line-height:1.65}
-.ps *{box-sizing:border-box}
-.ps .ps-w{max-width:1080px;margin:0 auto;padding:0 24px}
-.ps h2{font-size:clamp(1.6rem,3.4vw,2.2rem);line-height:1.2;margin:0 0 18px;text-align:center;color:#ece5d3}
-.ps p{color:#c9c0ab;margin:0 0 14px}
-.ps .ps-k{text-align:center;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:#c9a24a;font-weight:600;margin-bottom:14px}
-.ps .ps-score{display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;margin:6px 0 30px}
-.ps .ps-big{font-size:3rem;line-height:1;color:#ece5d3}
-.ps .ps-st{color:#c9a24a;letter-spacing:.15em}
-.ps .ps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.ps blockquote{margin:0;background:#1d1913;border:1px solid #33291a;padding:24px 22px;font-size:1rem;color:#c9c0ab}
-.ps cite{display:block;margin-top:12px;font-style:normal;font-size:.86rem;color:#948b74}
-.ps cite b{color:#ece5d3;font-weight:600}
-.ps .ps-note{text-align:center;font-size:.88rem;color:#948b74;margin-top:18px}
-.ps .ps-auth{max-width:760px;margin:64px auto 0;text-align:center}
-.ps .ps-logos{display:flex;gap:8px 26px;justify-content:center;flex-wrap:wrap;font-size:1.1rem;color:#ece5d3;margin:6px 0 14px}
-.ps .ps-media{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
-.ps .ps-media img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #33291a;display:block}
-@media(max-width:820px){.ps{padding:60px 0}.ps .ps-grid{grid-template-columns:1fr}.ps .ps-media{grid-template-columns:1fr 1fr}}
-</style>
-<style>
-/* carrossel horizontal: menos espaco no celular */
-.ps .ps-grid,.ps .ps-media{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 24px 14px;margin:0 -24px;scrollbar-width:thin}
-.ps .ps-grid>blockquote{flex:0 0 min(84%,360px);scroll-snap-align:center}
-.ps .ps-media{margin-top:22px}
-.ps .ps-media img{flex:0 0 min(78%,300px);width:auto;height:auto;aspect-ratio:4/3;scroll-snap-align:center}
-.ps .ps-hint{text-align:center;font-size:.8rem;opacity:.7;margin:6px 0 0;letter-spacing:.08em}
-@media(max-width:820px){.ps .ps-grid,.ps .ps-media{grid-template-columns:none}.ps{padding:48px 0}.ps .ps-auth{margin-top:40px}}
-</style>
 <prova-google></prova-google>
 <prova-video></prova-video>
 <section class="ps" id="prova-social"><div class="ps-w"><div class="ps-auth" style="margin-top:0">
@@ -812,7 +556,7 @@ src="https://www.facebook.com/tr?id=2427910797746602&ev=PageView&noscript=1"
         <div class="narrow">
           <hr class="rule rule-center" />
           <p class="manifesto">Se te chamam de egoísta porque você aprendeu a dizer não, <em>você achou seu bando.</em></p>
-          <p class="start">Comece hoje. Um dia de cada vez, por 365 dias.</p>
+          <p class="start">Comece hoje a sua Jornada de 90 dias. E siga com a gente o ano inteiro, no seu tempo.</p>
           <div class="price-line">R$ 49,90 por mês.</div>
           <a class="btn" href="https://pay.kiwify.com.br/Z9JJOH0" target="_blank" rel="noopener">QUERO ENTRAR AGORA</a>
         </div>
