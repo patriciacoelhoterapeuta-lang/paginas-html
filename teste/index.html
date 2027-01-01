@@ -78,9 +78,11 @@ function gate(){show(`<div class="in"><div class="bar"><i style="width:100%"></i
 // Formulários de captura da leadlovers (um por resultado). São identificadores públicos, sem token da conta.
 const LL={v:"22087231",s:"22087232",p:"22087233"};
 function papel(){const x={};for(const k in R)x[k]=R[k].q.reduce((t,q)=>t+a[q-1],0);return Object.keys(R).find(k=>x[k]===Math.max(...Object.values(x)))}
+// Percentuais em texto para o relatório por e-mail. Vão no campo "Empresa" do cadastro, que o e-mail lê com a tag EMPRESA.
+function percentuais(){const x={},N={v:"Vítima",s:"Salvador",p:"Vilão"};for(const k in R)x[k]=R[k].q.reduce((t,q)=>t+a[q-1],0);const sum=x.v+x.s+x.p;return sum?Object.keys(R).sort((a,b)=>x[b]-x[a]).map(k=>N[k]+" "+Math.round(x[k]/sum*100)+"%").join(", "):""}
 function enviar(email,tel,zap){let fone=tel.replace(/\D/g,"").replace(/^0+/,"");if(fone.length<12)fone="55"+fone;
  const f=document.createElement("form");f.method="post";f.action="https://paginas.rocks/pages/index/782118";f.target="envio";f.hidden=true;
- const d={id:"782118",mid:"782118",pid:LL[papel()],list_id:"782118",provider:"leadlovers",email:email,name:nome,phone:fone,message:"Aceite e-mail: sim. Aceite WhatsApp: "+(zap?"sim":"não")+".",source:new URLSearchParams(location.search).get("utm_source")||""};
+ const d={id:"782118",mid:"782118",pid:LL[papel()],list_id:"782118",provider:"leadlovers",email:email,name:nome,phone:fone,company:percentuais(),message:"Aceite e-mail: sim. Aceite WhatsApp: "+(zap?"sim":"não")+".",source:new URLSearchParams(location.search).get("utm_source")||""};
  for(const k in d){const i=document.createElement("input");i.type="hidden";i.name=k;i.value=d[k];f.appendChild(i)}
  document.body.appendChild(f);f.submit();f.remove();if(window.fbq)fbq("track","Lead")}
 function result(){const x={};for(const k in R)x[k]=R[k].q.reduce((s,q)=>s+a[q-1],0);
